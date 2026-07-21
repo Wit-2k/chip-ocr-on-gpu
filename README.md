@@ -2,7 +2,7 @@
 
 > 使用浏览器摄像头实时识别芯片型号，纯 OpenCV 分割 + RapidOCR 推理，无需部署 PaddleOCR。
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0.135+-009688?logo=fastapi&logoColor=white)![FastAPI](https://img.shields.io/badge/RapidOCR-3.8+-f44336?logo=rapidocr&logoColor=white)![Gradio](https://img.shields.io/badge/Gradio-6.13+-FF6B00?logo=gradio&logoColor=white)![OpenVINO](https://img.shields.io/badge/OpenVINO-2026+-0068B5?logo=intel&logoColor=white)![License](https://img.shields.io/badge/License-MIT-green)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.135+-009688?logo=fastapi&logoColor=white)![FastAPI](https://img.shields.io/badge/RapidOCR-3.8+-f44336?logo=rapidocr&logoColor=white)![Gradio](https://img.shields.io/badge/Gradio-6.13+-FF6B00?logo=gradio&logoColor=white)![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-CUDA-7B68EE?logo=onnx&logoColor=white)![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
@@ -64,6 +64,10 @@
 - Python ≥ 3.11（推荐 3.14）
 - 摄像头设备（推荐 2560×1440 @ 30fps）
 - Windows / macOS / Linux
+- **NVIDIA 独立显卡**（GPU 推理必需）
+  - 必须安装 **CUDA Toolkit**（与所用 PyTorch / RapidOCR 轮子匹配的版本）
+  - 必须安装 **cuDNN**，并将 cuDNN 运行库目录（包含 `cudnn64_*.dll` 等）添加到系统 `PATH` 环境变量中
+  - 缺少上述任一组件将无法加载 GPU 推理后端
 
 ### 安装依赖
 
@@ -147,11 +151,13 @@ python segment.py images/fourth.jpg chip_crop.jpg --no-debug
 
 | 配置项 | 值 |
 |---|---|
-| 推理引擎 | OpenVINO |
+| 推理引擎 | ONNX Runtime + CUDA |
 | 模型版本 | PPOCRv6 Small |
-| 检测输入限制 | `LIMIT_SIDE_LEN = 480` |
-| 性能提示 | LATENCY 模式，1 流，4 线程 |
-| 超线程 | 关闭 |
+| 检测输入限制 | `LIMIT_SIDE_LEN = 384` |
+| CUDA 设备 | `device_id = 0`，`use_cuda = True` |
+| cuDNN 卷积算法搜索 | `EXHAUSTIVE` |
+| 显存分配策略 | `arena_extend_strategy = kNextPowerOfTwo` |
+| 默认流拷贝 | `do_copy_in_default_stream = True` |
 
 ### 3. 型号规则库 (`chip_rules.csv`)
 
@@ -189,16 +195,24 @@ STC89C52RC,STC\s*89C52,STC89C52RC 单片机,90,1
 
 | 参数 | 默认值 | 说明 |
 |---|---|---|
-| `DEFAULT_CAPTURE_INTERVAL_SECONDS` | `1.0` | 抽帧间隔（秒） |
+| `DEFAULT_CAPTURE_INTERVAL_SECONDS` | `0.5` | 抽帧间隔（秒，2 FPS） |
 | `REALTIME_MAX_CHIPS` | `3` | 单帧最大芯片数 |
-| `OCR_MAX_IMAGE_SIDE` | `512` | 普通芯片 OCR 输入尺寸 |
-| `OCR_LARGE_CHIP_MAX_IMAGE_SIDE` | `768` | 大芯片 OCR 输入尺寸 |
-| `OCR_CACHE_IOU_THRESHOLD` | `0.72` | 芯片跟踪缓存 IoU 阈值 |
-| `JPEG_QUALITY` | `86` | JPEG 编码质量 |
+| `MAX_OCR_WORKERS` | `4` | 并发 OCR 线程数上限 |
+| `OCR_MAX_IMAGE_SIDE` | `384` | 普通芯片 OCR 输入长边 |
+| `OCR_LARGE_CHIP_MAX_IMAGE_SIDE` | `576` | 大芯片 OCR 输入长边 |
+| `OCR_LARGE_CHIP_SIDE_THRESHOLD` | `420` | 判定大芯片的长边阈值 |
+| `OCR_LARGE_CHIP_ASPECT_THRESHOLD` | `3.2` | 判定大芯片的宽高比阈值 |
+| `PREVIEW_MAX_IMAGE_SIDE` | `960` | 预览标注图长边 |
+| `OCR_CACHE_IOU_THRESHOLD` | `0.60` | 芯片跟踪缓存 IoU 阈值 |
+| `FRAME_DIFF_WIDTH` | `120` | 帧差分缩放宽度 |
+| `FRAME_DIFF_MEAN_THRESHOLD` | `3.0` | 帧差分均值阈值 |
+| `FRAME_DIFF_PIXEL_THRESHOLD` | `15` | 帧差分像素变化阈值 |
+| `FRAME_DIFF_CHANGED_RATIO_THRESHOLD` | `0.02` | 帧差分变化比例阈值 |
+| `JPEG_QUALITY` | `70` | JPEG 编码质量 |
 
 ### 摄像头设置
 
-推荐：**2560×1440 @ 30fps**（`display.js` 中配置）
+推荐：**2560×1440 @ 30fps**（`display.py` 中 `WEBCAM_CONSTRAINTS` 配置，注入 `display.js`）
 
 ---
 
@@ -245,6 +259,6 @@ powershell -File PID-Check.ps1
 ## 🤝 致谢
 
 - [RapidOCR](https://github.com/RapidAI/RapidOCR) — OCR 引擎封装
-- [OpenVINO](https://github.com/openvinotoolkit/openvino) — Intel 推理加速
+- [ONNX Runtime](https://github.com/microsoft/onnxruntime) — Nvidia 显卡推理后端 
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) — OCR 模型
 - [Gradio](https://github.com/gradio-app/gradio) — Web UI 框架
