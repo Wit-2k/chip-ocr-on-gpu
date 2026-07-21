@@ -16,7 +16,8 @@ import gradio as gr
 import numpy as np
 import requests
 
-DEFAULT_CAPTURE_INTERVAL_SECONDS = 1.0
+# ── 2 FPS 调优参数 ──────────────────────────────────────────
+DEFAULT_CAPTURE_INTERVAL_SECONDS = 0.5   # 原 1.0 → 0.5（2 FPS）
 DEFAULT_FRAME_HEIGHT = 1440
 DEFAULT_FRAME_WIDTH = 2560
 
@@ -26,6 +27,7 @@ from ocr_client import (
     is_ocr_ready,
     recognize_array,
 )
+import perfmon
 from runtime_paths import resource_path
 from segment import SegmentedChip, segment_array_with_metadata
 
@@ -54,21 +56,21 @@ GRADIO_SERVER_PORT = 7860
 RAW_CAMERA_FPS = 30.0
 MAX_OCR_WORKERS = 4
 REALTIME_MAX_CHIPS = 3
-OCR_MAX_IMAGE_SIDE = 512
-OCR_LARGE_CHIP_MAX_IMAGE_SIDE = 768
-OCR_LARGE_CHIP_SIDE_THRESHOLD = 560
+OCR_MAX_IMAGE_SIDE = 384                # 原 512 → 384
+OCR_LARGE_CHIP_MAX_IMAGE_SIDE = 576     # 原 768 → 576
+OCR_LARGE_CHIP_SIDE_THRESHOLD = 420     # 原 560 → 420
 OCR_LARGE_CHIP_ASPECT_THRESHOLD = 3.2
-PREVIEW_MAX_IMAGE_SIDE = 1280
-OCR_CACHE_IOU_THRESHOLD = 0.72
+PREVIEW_MAX_IMAGE_SIDE = 960            # 原 1280 → 960
+OCR_CACHE_IOU_THRESHOLD = 0.60          # 原 0.72 → 0.60（更积极复用缓存）
 CHIP_FINGERPRINT_SIZE = (96, 32)
 CHIP_FINGERPRINT_MEAN_THRESHOLD = 3.0
 CHIP_FINGERPRINT_PIXEL_THRESHOLD = 14
 CHIP_FINGERPRINT_CHANGED_RATIO_THRESHOLD = 0.03
-FRAME_DIFF_WIDTH = 160
-FRAME_DIFF_MEAN_THRESHOLD = 2.5
-FRAME_DIFF_PIXEL_THRESHOLD = 12
-FRAME_DIFF_CHANGED_RATIO_THRESHOLD = 0.015
-JPEG_QUALITY = 86
+FRAME_DIFF_WIDTH = 120                  # 原 160 → 120
+FRAME_DIFF_MEAN_THRESHOLD = 3.0         # 原 2.5 → 3.0
+FRAME_DIFF_PIXEL_THRESHOLD = 15         # 原 12 → 15
+FRAME_DIFF_CHANGED_RATIO_THRESHOLD = 0.02  # 原 0.015 → 0.02
+JPEG_QUALITY = 70                       # 原 86 → 70
 WEBCAM_CONSTRAINTS = {
     "video": {
         "width": {"ideal": DEFAULT_FRAME_WIDTH},
@@ -77,6 +79,7 @@ WEBCAM_CONSTRAINTS = {
     },
     "audio": False,
 }
+
 DISPLAY_HTML_PATH = resource_path("display.html")
 DISPLAY_CSS_PATH = resource_path("display.css")
 DISPLAY_JS_PATH = resource_path("display.js")
@@ -109,6 +112,7 @@ APP_CSS = load_text_asset(DISPLAY_CSS_PATH)
 WEBRTC_HTML = load_text_asset(DISPLAY_HTML_PATH)
 
 WEBRTC_JS = build_webrtc_js()
+perfmon.start()
 
 server_process: subprocess.Popen | None = None
 server_lock = threading.Lock()
@@ -648,6 +652,7 @@ def recognize_multi_chip_frame(
         annotated_image: str | None = None,
     ) -> dict[str, Any]:
         timings["total_ms"] = elapsed_ms(started_at)
+        perfmon.record_frame(timings, chips)
         return {
             "status": status,
             "summary": summary,

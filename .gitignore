@@ -33,3 +33,5 @@ test.py
 .claude/
 .agents/
 .hermes/
+
+CLAUDE.md

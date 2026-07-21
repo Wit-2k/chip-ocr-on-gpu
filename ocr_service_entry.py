@@ -14,7 +14,7 @@ DEFAULT_OCR_PORT = 8000
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="启动芯片 OCR 后端服务")
-    parser.add_argument("--host", default="0.0.0.0", help="监听地址")
+    parser.add_argument("--host", default="127.0.0.1", help="监听地址")
     parser.add_argument("--port", type=int, default=DEFAULT_OCR_PORT, help="监听端口")
     return parser.parse_args()
 

@@ -81,7 +81,7 @@ def wait_for_server(max_retries: int = 30, interval: float = 1.0) -> bool:
     return False
 
 
-def start_server(host: str = "0.0.0.0", port: int = PORT) -> subprocess.Popen:
+def start_server(host: str = "127.0.0.1", port: int = PORT) -> subprocess.Popen:
     """启动 OCR FastAPI 服务进程，并返回进程句柄。"""
     sidecar_exe = bundled_executable_path("ocr_server")
     if sidecar_exe is not None:

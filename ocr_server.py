@@ -1,9 +1,16 @@
 import os
 import signal
+import sys
 import threading
 import time
 from contextlib import asynccontextmanager
+from pathlib import Path
 from typing import Any
+
+# 从 nvidia/ 运行时，根目录模块在上级目录
+_ROOT = Path(__file__).resolve().parent.parent
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
 
 import cv2
 import numpy as np
@@ -15,7 +22,7 @@ from chip_preprocess import generate_chip_ocr_variants
 
 APP_IMPORT_PATH = "ocr_server:app"
 PREFERRED_ENHANCE_VARIANT = "laser_dark"
-LIMIT_SIDE_LEN = 480
+LIMIT_SIDE_LEN = 384  # 原 480 → 384
 
 engine: RapidOCR | None = None
 
@@ -25,7 +32,7 @@ def build_ocr_params() -> dict[str, Any]:
     for prefix, lang in [("Det", LangDet.CH), ("Rec", LangRec.CH)]:
         params.update(
             {
-                f"{prefix}.engine_type": EngineType.OPENVINO,
+                f"{prefix}.engine_type": EngineType.ONNXRUNTIME,
                 f"{prefix}.lang_type": lang,
                 f"{prefix}.ocr_version": OCRVersion.PPOCRV6,
                 f"{prefix}.model_type": ModelType.SMALL,
@@ -33,13 +40,15 @@ def build_ocr_params() -> dict[str, Any]:
         )
     params["Det.limit_side_len"] = LIMIT_SIDE_LEN
 
-    prefix = "EngineConfig.openvino"
+    # ONNX Runtime + CUDA 配置
+    prefix = "EngineConfig.onnxruntime"
     params.update(
         {
-            f"{prefix}.performance_hint": "LATENCY",
-            f"{prefix}.num_streams": 1,
-            f"{prefix}.inference_num_threads": 4,
-            f"{prefix}.enable_hyper_threading": False,
+            f"{prefix}.use_cuda": True,
+            f"{prefix}.cuda_ep_cfg.device_id": 0,
+            f"{prefix}.cuda_ep_cfg.arena_extend_strategy": "kNextPowerOfTwo",
+            f"{prefix}.cuda_ep_cfg.cudnn_conv_algo_search": "EXHAUSTIVE",
+            f"{prefix}.cuda_ep_cfg.do_copy_in_default_stream": True,
         }
     )
 
@@ -137,7 +146,7 @@ def recognize_image(img: np.ndarray, enhance: bool = True) -> dict[str, Any]:
 async def lifespan(app: FastAPI):
     global engine
     engine = create_ocr_engine()
-    print("✅ OCR 引擎加载完成")
+    print("✅ OCR 引擎加载完成 (ONNX Runtime + CUDA)")
     yield
     engine = None
     print("👋 OCR 引擎已释放")
