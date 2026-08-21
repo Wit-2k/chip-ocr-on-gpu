@@ -1,17 +1,8 @@
 import os
-import signal
-import sys
 import threading
 import time
 from contextlib import asynccontextmanager
-from pathlib import Path
 from typing import Any
-
-# 从 nvidia/ 运行时，根目录模块在上级目录
-_ROOT = Path(__file__).resolve().parent.parent
-if str(_ROOT) not in sys.path:
-    sys.path.insert(0, str(_ROOT))
-
 import cv2
 import numpy as np
 from fastapi import FastAPI, File, Request, UploadFile
@@ -32,16 +23,18 @@ def build_ocr_params() -> dict[str, Any]:
     for prefix, lang in [("Det", LangDet.CH), ("Rec", LangRec.CH)]:
         params.update(
             {
-                f"{prefix}.engine_type": EngineType.ONNXRUNTIME,
+                f"{prefix}.engine_type": EngineType.TORCH,
                 f"{prefix}.lang_type": lang,
                 f"{prefix}.ocr_version": OCRVersion.PPOCRV6,
                 f"{prefix}.model_type": ModelType.SMALL,
             }
         )
+
+    params["Cls.engine_type"] = EngineType.TORCH
     params["Det.limit_side_len"] = LIMIT_SIDE_LEN
 
-    # ONNX Runtime + CUDA 配置
-    prefix = "EngineConfig.onnxruntime"
+    # CUDA 配置
+    prefix = "EngineConfig.torch"
     params.update(
         {
             f"{prefix}.use_cuda": True,
@@ -146,7 +139,7 @@ def recognize_image(img: np.ndarray, enhance: bool = True) -> dict[str, Any]:
 async def lifespan(app: FastAPI):
     global engine
     engine = create_ocr_engine()
-    print("✅ OCR 引擎加载完成 (ONNX Runtime + CUDA)")
+    print("✅ OCR 引擎加载完成 (PyTorch)")
     yield
     engine = None
     print("👋 OCR 引擎已释放")

@@ -1,562 +1,5958 @@
 {
-  "saved_at": "2026-07-19T07:12:01.293281+00:00",
+  "saved_at": "2026-08-21T09:54:08.234846+00:00",
   "summary": {
-    "session_seconds": 39.5,
-    "frame_count": 24,
-    "frames_in_buffer": 24,
+    "session_seconds": 648.8,
+    "frame_count": 190,
+    "frames_in_buffer": 190,
     "total_ms": {
-      "avg": 383.8,
-      "min": 75.6,
-      "max": 1076.9,
-      "p50": 321.8,
-      "p95": 895.8,
-      "count": 24
+      "avg": 582.3,
+      "min": 47.9,
+      "max": 1237.1,
+      "p50": 633.4,
+      "p95": 955.5,
+      "count": 190
     },
     "segment_ms": {
-      "avg": 118.4,
-      "min": 60.0,
-      "max": 189.7,
-      "p50": 108.3,
-      "p95": 182.5,
-      "count": 24
+      "avg": 133.6,
+      "min": 33.5,
+      "max": 239.5,
+      "p50": 128.3,
+      "p95": 185.5,
+      "count": 190
     },
     "ocr_ms": {
-      "avg": 300.1,
-      "min": 83.1,
-      "max": 909.3,
-      "p50": 210.7,
-      "p95": 909.3,
-      "count": 18
+      "avg": 422.9,
+      "min": 0.5,
+      "max": 975.0,
+      "p50": 472.3,
+      "p95": 775.6,
+      "count": 188
     },
     "preview_ms": {
-      "avg": 7.6,
-      "min": 4.0,
-      "max": 24.5,
-      "p50": 7.3,
-      "p95": 9.1,
-      "count": 24
+      "avg": 6.7,
+      "min": 3.7,
+      "max": 23.3,
+      "p50": 6.8,
+      "p95": 7.6,
+      "count": 190
     },
     "decode_ms": {
-      "avg": 17.1,
-      "min": 10.8,
-      "max": 24.5,
-      "p50": 17.1,
-      "p95": 24.4,
-      "count": 24
+      "avg": 10.3,
+      "min": 8.9,
+      "max": 18.2,
+      "p50": 10.2,
+      "p95": 11.5,
+      "count": 190
     },
     "chip_ocr_wall_ms": {
-      "avg": 298.6,
-      "min": 81.5,
-      "max": 908.1,
-      "p50": 208.7,
-      "p95": 908.1,
-      "count": 18
+      "avg": 334.5,
+      "min": 0.0,
+      "max": 971.8,
+      "p50": 406.9,
+      "p95": 736.9,
+      "count": 357
     },
     "chip_inference_ms": {
-      "avg": 276.1,
-      "min": 71.8,
-      "max": 888.6,
-      "p50": 175.8,
-      "p95": 888.6,
-      "count": 18
+      "avg": 241.5,
+      "min": 64.6,
+      "max": 752.5,
+      "p50": 104.3,
+      "p95": 475.1,
+      "count": 357
     },
-    "chip_count_avg": 1.0,
-    "cache_hit_total": 0,
+    "chip_count_avg": 1.9,
+    "cache_hit_total": 60,
     "variant_distribution": {
-      "laser_dark": 16,
-      "clahe_sharpen": 2
+      "laser_dark": 174,
+      "upscaled": 2,
+      "clahe_sharpen": 110,
+      "blackhat": 8,
+      "laser_bright": 2,
+      "original": 1
     }
   },
   "records": [
     {
-      "ts": "2026-07-19T07:11:35.340202+00:00",
+      "ts": "2026-08-21T09:43:58.155289+00:00",
       "frame_index": 0,
       "request_ms": 0.01,
       "frame_stable": false,
-      "decode_ms": 24.38,
-      "segment_ms": 103.73,
-      "preview_ms": 24.47,
-      "service_ms": 14.91,
-      "ocr_ms": 909.34,
+      "decode_ms": 18.23,
+      "segment_ms": 192.61,
+      "preview_ms": 23.34,
+      "service_ms": 23.78,
+      "ocr_ms": 969.53,
       "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 1076.9,
+      "ocr_real_count": 2,
+      "total_ms": 1227.55,
       "chips": [
         {
           "index": 1,
           "cached": false,
-          "ocr_wall_ms": 908.15,
-          "inference_time_ms": 888.57,
+          "ocr_wall_ms": 968.24,
+          "inference_time_ms": 390.49,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x245"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 966.1,
+          "inference_time_ms": 532.08,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:43:59.675194+00:00",
+      "frame_index": 1,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 11.51,
+      "segment_ms": 168.42,
+      "preview_ms": 6.91,
+      "service_ms": 2.11,
+      "ocr_ms": 558.3,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 747.3,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 557.0,
+          "inference_time_ms": 409.32,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x246"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 556.9,
+          "inference_time_ms": 113.49,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x204"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:00.632657+00:00",
+      "frame_index": 2,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 9.45,
+      "segment_ms": 165.02,
+      "preview_ms": 6.4,
+      "service_ms": 2.02,
+      "ocr_ms": 515.11,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 698.07,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 409.02,
+          "inference_time_ms": 402.36,
+          "preprocess_variant": "upscaled",
+          "ocr_input_size": "576x246"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 513.58,
+          "inference_time_ms": 103.74,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x205"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:01.630276+00:00",
+      "frame_index": 3,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 14.78,
+      "segment_ms": 180.85,
+      "preview_ms": 5.57,
+      "service_ms": 18.75,
+      "ocr_ms": 489.84,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 709.84,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 488.45,
+          "inference_time_ms": 398.79,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x246"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 86.96,
+          "inference_time_ms": 78.66,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x219"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:02.522256+00:00",
+      "frame_index": 4,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.08,
+      "segment_ms": 159.1,
+      "preview_ms": 4.7,
+      "service_ms": 15.09,
+      "ocr_ms": 383.74,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 572.77,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 297.54,
+          "inference_time_ms": 279.55,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x245"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 381.8,
+          "inference_time_ms": 81.92,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x203"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:03.455560+00:00",
+      "frame_index": 5,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.2,
+      "segment_ms": 176.04,
+      "preview_ms": 4.64,
+      "service_ms": 2.26,
+      "ocr_ms": 372.51,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 565.71,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 371.18,
+          "inference_time_ms": 293.0,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x245"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 76.82,
+          "inference_time_ms": 69.49,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x204"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:04.491108+00:00",
+      "frame_index": 6,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.15,
+      "segment_ms": 152.15,
+      "preview_ms": 5.38,
+      "service_ms": 25.36,
+      "ocr_ms": 401.87,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 594.97,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 330.31,
+          "inference_time_ms": 307.03,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x245"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 399.93,
+          "inference_time_ms": 72.61,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x203"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:05.124014+00:00",
+      "frame_index": 7,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.9,
+      "segment_ms": 125.96,
+      "preview_ms": 4.67,
+      "service_ms": 2.22,
+      "ocr_ms": 93.94,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 237.76,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 92.9,
+          "inference_time_ms": 65.78,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x206"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:05.924449+00:00",
+      "frame_index": 8,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.66,
+      "segment_ms": 121.28,
+      "preview_ms": 4.69,
+      "service_ms": 25.89,
+      "ocr_ms": 371.58,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 533.16,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 370.01,
+          "inference_time_ms": 351.38,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x208"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:06.771715+00:00",
+      "frame_index": 9,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.65,
+      "segment_ms": 179.41,
+      "preview_ms": 5.31,
+      "service_ms": 2.38,
+      "ocr_ms": 183.95,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 381.75,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 182.46,
+          "inference_time_ms": 80.58,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x233"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 101.33,
+          "inference_time_ms": 80.17,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x197"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:07.303794+00:00",
+      "frame_index": 10,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 10.27,
+      "segment_ms": 188.5,
+      "preview_ms": 4.69,
+      "service_ms": 26.77,
+      "ocr_ms": 184.01,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 414.32,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 181.15,
+          "inference_time_ms": 64.56,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x234"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 180.8,
+          "inference_time_ms": 79.14,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x196"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:07.816850+00:00",
+      "frame_index": 11,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 13.05,
+      "segment_ms": 203.32,
+      "preview_ms": 6.27,
+      "service_ms": 19.09,
+      "ocr_ms": 180.9,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 422.7,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 178.03,
+          "inference_time_ms": 65.75,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 178.1,
+          "inference_time_ms": 76.57,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x196"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:08.298533+00:00",
+      "frame_index": 12,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.54,
+      "segment_ms": 200.46,
+      "preview_ms": 6.93,
+      "service_ms": 27.27,
+      "ocr_ms": 162.01,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 407.26,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 160.35,
+          "inference_time_ms": 68.51,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x233"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 160.21,
+          "inference_time_ms": 70.81,
           "preprocess_variant": "laser_dark",
           "ocr_input_size": "576x195"
         }
       ]
     },
     {
-      "ts": "2026-07-19T07:11:36.022050+00:00",
-      "frame_index": 1,
-      "request_ms": 0.01,
-      "frame_stable": true,
-      "decode_ms": 18.72,
-      "segment_ms": 103.27,
-      "preview_ms": 7.93,
-      "service_ms": 23.17,
-      "ocr_ms": 109.01,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 262.17,
-      "chips": [
-        {
-          "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 107.49,
-          "inference_time_ms": 97.75,
-          "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x200"
-        }
-      ]
-    },
-    {
-      "ts": "2026-07-19T07:11:36.481465+00:00",
-      "frame_index": 2,
-      "request_ms": 0.0,
-      "frame_stable": true,
-      "decode_ms": 14.17,
-      "segment_ms": 101.77,
-      "preview_ms": 7.75,
-      "service_ms": 22.46,
-      "ocr_ms": 83.09,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 229.31,
-      "chips": [
-        {
-          "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 81.52,
-          "inference_time_ms": 71.75,
-          "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x199"
-        }
-      ]
-    },
-    {
-      "ts": "2026-07-19T07:11:37.183309+00:00",
-      "frame_index": 3,
-      "request_ms": 0.0,
-      "frame_stable": true,
-      "decode_ms": 12.8,
-      "segment_ms": 112.46,
-      "preview_ms": 6.78,
-      "service_ms": 21.0,
-      "ocr_ms": 275.15,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 428.26,
-      "chips": [
-        {
-          "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 273.7,
-          "inference_time_ms": 255.65,
-          "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x202"
-        }
-      ]
-    },
-    {
-      "ts": "2026-07-19T07:11:37.541911+00:00",
-      "frame_index": 4,
-      "request_ms": 0.0,
-      "frame_stable": true,
-      "decode_ms": 12.86,
-      "segment_ms": 108.34,
-      "preview_ms": 7.17,
-      "service_ms": 16.25,
-      "ocr_ms": 144.72,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 289.4,
-      "chips": [
-        {
-          "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 143.33,
-          "inference_time_ms": 123.58,
-          "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x200"
-        }
-      ]
-    },
-    {
-      "ts": "2026-07-19T07:11:38.054162+00:00",
-      "frame_index": 5,
-      "request_ms": 0.01,
-      "frame_stable": true,
-      "decode_ms": 24.5,
-      "segment_ms": 112.53,
-      "preview_ms": 6.62,
-      "service_ms": 17.39,
-      "ocr_ms": 144.39,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 305.49,
-      "chips": [
-        {
-          "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 143.03,
-          "inference_time_ms": 124.18,
-          "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x199"
-        }
-      ]
-    },
-    {
-      "ts": "2026-07-19T07:11:38.558343+00:00",
-      "frame_index": 6,
-      "request_ms": 0.01,
-      "frame_stable": true,
-      "decode_ms": 23.27,
-      "segment_ms": 108.93,
-      "preview_ms": 9.05,
-      "service_ms": 21.02,
-      "ocr_ms": 148.09,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 310.42,
-      "chips": [
-        {
-          "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 146.63,
-          "inference_time_ms": 127.21,
-          "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x197"
-        }
-      ]
-    },
-    {
-      "ts": "2026-07-19T07:11:39.086993+00:00",
-      "frame_index": 7,
-      "request_ms": 0.01,
-      "frame_stable": false,
-      "decode_ms": 22.28,
-      "segment_ms": 97.99,
-      "preview_ms": 7.68,
-      "service_ms": 21.55,
-      "ocr_ms": 190.78,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 340.34,
-      "chips": [
-        {
-          "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 189.53,
-          "inference_time_ms": 171.62,
-          "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x197"
-        }
-      ]
-    },
-    {
-      "ts": "2026-07-19T07:11:40.089344+00:00",
-      "frame_index": 8,
-      "request_ms": 0.0,
-      "frame_stable": false,
-      "decode_ms": 13.35,
-      "segment_ms": 189.68,
-      "preview_ms": 6.06,
-      "service_ms": 19.65,
-      "ocr_ms": 612.23,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 841.02,
-      "chips": [
-        {
-          "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 611.03,
-          "inference_time_ms": 578.21,
-          "preprocess_variant": "clahe_sharpen",
-          "ocr_input_size": "576x216"
-        }
-      ]
-    },
-    {
-      "ts": "2026-07-19T07:11:40.325736+00:00",
-      "frame_index": 9,
-      "request_ms": 0.0,
-      "frame_stable": false,
-      "decode_ms": 11.38,
-      "segment_ms": 59.99,
-      "preview_ms": 4.16,
-      "total_ms": 75.57
-    },
-    {
-      "ts": "2026-07-19T07:11:40.912705+00:00",
-      "frame_index": 10,
-      "request_ms": 0.0,
-      "frame_stable": false,
-      "decode_ms": 10.81,
-      "segment_ms": 150.41,
-      "preview_ms": 4.3,
-      "total_ms": 165.56
-    },
-    {
-      "ts": "2026-07-19T07:11:41.455294+00:00",
-      "frame_index": 11,
-      "request_ms": 0.0,
-      "frame_stable": false,
-      "decode_ms": 14.95,
-      "segment_ms": 182.54,
-      "preview_ms": 4.73,
-      "total_ms": 202.26
-    },
-    {
-      "ts": "2026-07-19T07:11:41.872645+00:00",
-      "frame_index": 12,
-      "request_ms": 0.01,
-      "frame_stable": false,
-      "decode_ms": 18.1,
-      "segment_ms": 100.65,
-      "preview_ms": 3.96,
-      "total_ms": 122.76
-    },
-    {
-      "ts": "2026-07-19T07:11:42.449947+00:00",
+      "ts": "2026-08-21T09:44:08.802085+00:00",
       "frame_index": 13,
-      "request_ms": 0.01,
-      "frame_stable": false,
-      "decode_ms": 16.96,
-      "segment_ms": 172.68,
-      "preview_ms": 5.83,
-      "total_ms": 195.53
-    },
-    {
-      "ts": "2026-07-19T07:11:43.401533+00:00",
-      "frame_index": 14,
-      "request_ms": 0.01,
-      "frame_stable": false,
-      "decode_ms": 19.49,
-      "segment_ms": 176.12,
-      "preview_ms": 8.9,
-      "service_ms": 30.32,
-      "ocr_ms": 421.1,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.48,
+      "segment_ms": 181.15,
+      "preview_ms": 5.36,
+      "service_ms": 26.24,
+      "ocr_ms": 183.89,
       "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 655.98,
+      "ocr_real_count": 2,
+      "total_ms": 407.18,
       "chips": [
         {
           "index": 1,
           "cached": false,
-          "ocr_wall_ms": 420.2,
-          "inference_time_ms": 392.7,
+          "ocr_wall_ms": 180.69,
+          "inference_time_ms": 71.71,
           "preprocess_variant": "laser_dark",
-          "ocr_input_size": "543x168"
+          "ocr_input_size": "576x230"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 107.25,
+          "inference_time_ms": 76.22,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x201"
         }
       ]
     },
     {
-      "ts": "2026-07-19T07:11:43.954659+00:00",
+      "ts": "2026-08-21T09:44:09.198768+00:00",
+      "frame_index": 14,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.25,
+      "segment_ms": 146.1,
+      "preview_ms": 8.37,
+      "service_ms": 29.16,
+      "ocr_ms": 114.03,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 307.96,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 111.89,
+          "inference_time_ms": 77.93,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x220"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:09.716565+00:00",
       "frame_index": 15,
       "request_ms": 0.0,
       "frame_stable": false,
-      "decode_ms": 17.38,
-      "segment_ms": 177.09,
-      "preview_ms": 4.14,
-      "total_ms": 198.65
-    },
-    {
-      "ts": "2026-07-19T07:11:44.750466+00:00",
-      "frame_index": 16,
-      "request_ms": 0.01,
-      "frame_stable": false,
-      "decode_ms": 16.84,
-      "segment_ms": 82.85,
-      "preview_ms": 8.45,
-      "service_ms": 22.5,
-      "ocr_ms": 376.42,
+      "decode_ms": 10.37,
+      "segment_ms": 158.47,
+      "preview_ms": 6.68,
+      "service_ms": 24.64,
+      "ocr_ms": 117.8,
       "cache_hits": 0,
       "ocr_real_count": 1,
-      "total_ms": 507.11,
+      "total_ms": 318.04,
       "chips": [
         {
           "index": 1,
           "cached": false,
-          "ocr_wall_ms": 375.19,
-          "inference_time_ms": 358.3,
+          "ocr_wall_ms": 116.53,
+          "inference_time_ms": 78.21,
           "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x200"
+          "ocr_input_size": "576x195"
         }
       ]
     },
     {
-      "ts": "2026-07-19T07:11:45.600299+00:00",
-      "frame_index": 17,
-      "request_ms": 0.01,
-      "frame_stable": true,
-      "decode_ms": 15.52,
-      "segment_ms": 103.52,
-      "preview_ms": 8.02,
-      "service_ms": 14.64,
-      "ocr_ms": 210.73,
+      "ts": "2026-08-21T09:44:10.550362+00:00",
+      "frame_index": 16,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.7,
+      "segment_ms": 178.47,
+      "preview_ms": 6.67,
+      "service_ms": 13.65,
+      "ocr_ms": 452.2,
       "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 352.51,
+      "ocr_real_count": 2,
+      "total_ms": 660.77,
       "chips": [
         {
           "index": 1,
           "cached": false,
-          "ocr_wall_ms": 208.7,
-          "inference_time_ms": 175.8,
+          "ocr_wall_ms": 449.32,
+          "inference_time_ms": 359.29,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x228"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 449.08,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x195"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:11.235841+00:00",
+      "frame_index": 17,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.97,
+      "segment_ms": 175.61,
+      "preview_ms": 4.71,
+      "service_ms": 2.44,
+      "ocr_ms": 156.25,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 349.04,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 73.57,
+          "inference_time_ms": 65.76,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x235"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 154.36,
+          "inference_time_ms": 79.3,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x198"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:11.767170+00:00",
+      "frame_index": 18,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.86,
+      "segment_ms": 197.57,
+      "preview_ms": 5.53,
+      "service_ms": 2.32,
+      "ocr_ms": 158.5,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 373.84,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 156.86,
+          "inference_time_ms": 67.41,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x231"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 88.36,
+          "inference_time_ms": 67.77,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x204"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:12.591880+00:00",
+      "frame_index": 19,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.42,
+      "segment_ms": 211.05,
+      "preview_ms": 5.26,
+      "service_ms": 24.91,
+      "ocr_ms": 450.24,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 701.94,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 445.34,
+          "inference_time_ms": 329.88,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x231"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 446.47,
+          "inference_time_ms": 82.4,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x203"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:13.197663+00:00",
+      "frame_index": 20,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.76,
+      "segment_ms": 185.51,
+      "preview_ms": 6.46,
+      "service_ms": 2.22,
+      "ocr_ms": 97.64,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 302.64,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 96.14,
+          "inference_time_ms": 74.08,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x233"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:13.929338+00:00",
+      "frame_index": 21,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.47,
+      "segment_ms": 166.93,
+      "preview_ms": 5.28,
+      "service_ms": 13.2,
+      "ocr_ms": 343.66,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 539.59,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 341.56,
+          "inference_time_ms": 322.28,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:28.038893+00:00",
+      "frame_index": 22,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.2,
+      "segment_ms": 194.57,
+      "preview_ms": 6.06,
+      "service_ms": 12.98,
+      "ocr_ms": 418.3,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 642.19,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 415.4,
+          "inference_time_ms": 71.58,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x233"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 347.42,
+          "inference_time_ms": 307.68,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x198"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:28.695163+00:00",
+      "frame_index": 23,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 11.6,
+      "segment_ms": 176.75,
+      "preview_ms": 4.65,
+      "service_ms": 2.32,
+      "ocr_ms": 106.16,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 301.55,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 322.28,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 104.63,
+          "inference_time_ms": 72.43,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x201"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:29.217078+00:00",
+      "frame_index": 24,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.74,
+      "segment_ms": 181.52,
+      "preview_ms": 4.82,
+      "service_ms": 15.19,
+      "ocr_ms": 111.65,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 322.98,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 322.28,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 108.98,
+          "inference_time_ms": 76.63,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x194"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:29.658785+00:00",
+      "frame_index": 25,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.53,
+      "segment_ms": 142.61,
+      "preview_ms": 5.82,
+      "service_ms": 14.18,
+      "ocr_ms": 89.02,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 262.23,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 87.41,
+          "inference_time_ms": 68.47,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x209"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:30.280233+00:00",
+      "frame_index": 26,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.79,
+      "segment_ms": 167.96,
+      "preview_ms": 7.04,
+      "service_ms": 18.21,
+      "ocr_ms": 180.36,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 383.41,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 177.84,
+          "inference_time_ms": 68.39,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 177.23,
+          "inference_time_ms": 73.58,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x203"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:30.974921+00:00",
+      "frame_index": 27,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.4,
+      "segment_ms": 184.96,
+      "preview_ms": 6.41,
+      "service_ms": 20.56,
+      "ocr_ms": 361.15,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 583.55,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 358.23,
+          "inference_time_ms": 326.36,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x233"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:31.699379+00:00",
+      "frame_index": 28,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 9.97,
+      "segment_ms": 142.45,
+      "preview_ms": 5.08,
+      "service_ms": 2.4,
+      "ocr_ms": 117.52,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 277.48,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 116.12,
+          "inference_time_ms": 87.49,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:32.166650+00:00",
+      "frame_index": 29,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.91,
+      "segment_ms": 166.38,
+      "preview_ms": 4.72,
+      "service_ms": 20.68,
+      "ocr_ms": 75.43,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 277.17,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 73.89,
+          "inference_time_ms": 67.11,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x235"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:32.692853+00:00",
+      "frame_index": 30,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.69,
+      "segment_ms": 174.42,
+      "preview_ms": 5.23,
+      "service_ms": 18.95,
+      "ocr_ms": 86.49,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 295.84,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 84.84,
+          "inference_time_ms": 66.13,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x231"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:33.187281+00:00",
+      "frame_index": 31,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.45,
+      "segment_ms": 170.7,
+      "preview_ms": 6.8,
+      "service_ms": 2.22,
+      "ocr_ms": 86.01,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 275.23,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 84.67,
+          "inference_time_ms": 78.61,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:34.489936+00:00",
+      "frame_index": 32,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 11.36,
+      "segment_ms": 167.21,
+      "preview_ms": 6.87,
+      "service_ms": 2.34,
+      "ocr_ms": 377.87,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 565.7,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 375.92,
+          "inference_time_ms": 345.81,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x234"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:52.864570+00:00",
+      "frame_index": 33,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.05,
+      "segment_ms": 143.44,
+      "preview_ms": 7.03,
+      "service_ms": 14.15,
+      "ocr_ms": 744.06,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 918.78,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 653.45,
+          "inference_time_ms": 646.99,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 742.35,
+          "inference_time_ms": 87.54,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x195"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:54.114954+00:00",
+      "frame_index": 34,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.86,
+      "segment_ms": 138.44,
+      "preview_ms": 7.12,
+      "service_ms": 16.8,
+      "ocr_ms": 1.01,
+      "cache_hits": 2,
+      "ocr_real_count": 0,
+      "total_ms": 173.28,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 345.81,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:44:55.730852+00:00",
+      "frame_index": 35,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.42,
+      "segment_ms": 173.7,
+      "preview_ms": 7.35,
+      "service_ms": 2.34,
+      "ocr_ms": 598.56,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 792.41,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 596.59,
+          "inference_time_ms": 578.67,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x226"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 69.11,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:07.354904+00:00",
+      "frame_index": 36,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.9,
+      "segment_ms": 119.9,
+      "preview_ms": 7.23,
+      "service_ms": 12.71,
+      "ocr_ms": 272.07,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 421.85,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 271.03,
+          "inference_time_ms": 265.2,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x223"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:08.204342+00:00",
+      "frame_index": 37,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.36,
+      "segment_ms": 134.65,
+      "preview_ms": 6.91,
+      "service_ms": 12.4,
+      "ocr_ms": 88.18,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 252.56,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 87.08,
+          "inference_time_ms": 80.69,
           "preprocess_variant": "laser_dark",
           "ocr_input_size": "576x225"
         }
       ]
     },
     {
-      "ts": "2026-07-19T07:11:46.052602+00:00",
-      "frame_index": 18,
-      "request_ms": 0.01,
-      "frame_stable": false,
-      "decode_ms": 18.11,
-      "segment_ms": 96.22,
-      "preview_ms": 7.76,
-      "service_ms": 16.35,
-      "ocr_ms": 169.12,
+      "ts": "2026-08-21T09:45:09.172321+00:00",
+      "frame_index": 38,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.14,
+      "segment_ms": 131.1,
+      "preview_ms": 7.24,
+      "service_ms": 2.27,
+      "ocr_ms": 91.69,
       "cache_hits": 0,
       "ocr_real_count": 1,
-      "total_ms": 307.63,
+      "total_ms": 242.5,
       "chips": [
         {
           "index": 1,
           "cached": false,
-          "ocr_wall_ms": 167.54,
-          "inference_time_ms": 148.6,
+          "ocr_wall_ms": 90.63,
+          "inference_time_ms": 83.74,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x225"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:10.514650+00:00",
+      "frame_index": 39,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.09,
+      "segment_ms": 146.14,
+      "preview_ms": 7.1,
+      "service_ms": 19.38,
+      "ocr_ms": 397.98,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 580.75,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 396.55,
+          "inference_time_ms": 390.48,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x226"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:34.073135+00:00",
+      "frame_index": 40,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.78,
+      "segment_ms": 119.77,
+      "preview_ms": 7.27,
+      "service_ms": 2.24,
+      "ocr_ms": 0.45,
+      "cache_hits": 1,
+      "ocr_real_count": 0,
+      "total_ms": 140.56,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 390.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:35.075954+00:00",
+      "frame_index": 41,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.77,
+      "segment_ms": 128.22,
+      "preview_ms": 6.96,
+      "service_ms": 2.15,
+      "ocr_ms": 0.46,
+      "cache_hits": 1,
+      "ocr_real_count": 0,
+      "total_ms": 148.67,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 390.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:37.100905+00:00",
+      "frame_index": 42,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.58,
+      "segment_ms": 135.93,
+      "preview_ms": 5.56,
+      "service_ms": 18.16,
+      "ocr_ms": 0.6,
+      "cache_hits": 1,
+      "ocr_real_count": 0,
+      "total_ms": 170.9,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 390.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:41.848811+00:00",
+      "frame_index": 43,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 8.87,
+      "segment_ms": 144.3,
+      "preview_ms": 4.81,
+      "service_ms": 2.39,
+      "ocr_ms": 795.09,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 955.5,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 793.12,
+          "inference_time_ms": 464.62,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x200"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 793.16,
+          "inference_time_ms": 298.37,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x219"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:43.125728+00:00",
+      "frame_index": 44,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.56,
+      "segment_ms": 158.97,
+      "preview_ms": 4.77,
+      "service_ms": 2.26,
+      "ocr_ms": 557.27,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 732.9,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 555.93,
+          "inference_time_ms": 263.84,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x218"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 555.61,
+          "inference_time_ms": 262.12,
+          "preprocess_variant": "blackhat",
+          "ocr_input_size": "576x227"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:43.976904+00:00",
+      "frame_index": 45,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 11.21,
+      "segment_ms": 158.89,
+      "preview_ms": 5.02,
+      "service_ms": 19.18,
+      "ocr_ms": 385.72,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 580.07,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 317.86,
+          "inference_time_ms": 306.85,
+          "preprocess_variant": "upscaled",
+          "ocr_input_size": "576x223"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 383.9,
+          "inference_time_ms": 68.29,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x227"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:45.403719+00:00",
+      "frame_index": 46,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.51,
+      "segment_ms": 239.49,
+      "preview_ms": 4.36,
+      "service_ms": 2.16,
+      "ocr_ms": 759.4,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 1014.98,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 758.39,
+          "inference_time_ms": 752.47,
+          "preprocess_variant": "blackhat",
+          "ocr_input_size": "567x477"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:45.933620+00:00",
+      "frame_index": 47,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.51,
+      "segment_ms": 33.51,
+      "preview_ms": 3.84,
+      "total_ms": 47.9
+    },
+    {
+      "ts": "2026-08-21T09:45:46.444548+00:00",
+      "frame_index": 48,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 12.0,
+      "segment_ms": 37.74,
+      "preview_ms": 3.72,
+      "total_ms": 53.5
+    },
+    {
+      "ts": "2026-08-21T09:45:48.131686+00:00",
+      "frame_index": 49,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 11.53,
+      "segment_ms": 221.77,
+      "preview_ms": 7.42,
+      "service_ms": 21.26,
+      "ocr_ms": 975.0,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 1237.06,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 971.8,
+          "inference_time_ms": 354.38,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x244"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 970.93,
+          "inference_time_ms": 581.49,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x358"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:48.977154+00:00",
+      "frame_index": 50,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.56,
+      "segment_ms": 137.37,
+      "preview_ms": 4.95,
+      "service_ms": 2.23,
+      "ocr_ms": 429.64,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 584.82,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 428.49,
+          "inference_time_ms": 402.39,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x239"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:49.915064+00:00",
+      "frame_index": 51,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.59,
+      "segment_ms": 124.09,
+      "preview_ms": 7.57,
+      "service_ms": 2.74,
+      "ocr_ms": 379.76,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 523.79,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 378.34,
+          "inference_time_ms": 345.38,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:50.943100+00:00",
+      "frame_index": 52,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.78,
+      "segment_ms": 122.58,
+      "preview_ms": 5.5,
+      "service_ms": 26.27,
+      "ocr_ms": 388.3,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 552.49,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 386.28,
+          "inference_time_ms": 353.77,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x236"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:52.012127+00:00",
+      "frame_index": 53,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.73,
+      "segment_ms": 126.07,
+      "preview_ms": 6.28,
+      "service_ms": 20.16,
+      "ocr_ms": 456.27,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 619.57,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 454.84,
+          "inference_time_ms": 436.98,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:53.024471+00:00",
+      "frame_index": 54,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.33,
+      "segment_ms": 143.48,
+      "preview_ms": 6.02,
+      "service_ms": 20.82,
+      "ocr_ms": 450.01,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 630.74,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 448.25,
+          "inference_time_ms": 429.16,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:53.928891+00:00",
+      "frame_index": 55,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.87,
+      "segment_ms": 139.11,
+      "preview_ms": 7.25,
+      "service_ms": 2.6,
+      "ocr_ms": 377.13,
+      "cache_hits": 0,
+      "ocr_real_count": 1,
+      "total_ms": 536.02,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 375.4,
+          "inference_time_ms": 351.9,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:55.258048+00:00",
+      "frame_index": 56,
+      "request_ms": 0.02,
+      "frame_stable": false,
+      "decode_ms": 9.71,
+      "segment_ms": 130.2,
+      "preview_ms": 5.81,
+      "service_ms": 2.65,
+      "ocr_ms": 717.75,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 866.2,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 716.15,
+          "inference_time_ms": 356.45,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x235"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 715.04,
+          "inference_time_ms": 337.27,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x209"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:56.047410+00:00",
+      "frame_index": 57,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.22,
+      "segment_ms": 146.25,
+      "preview_ms": 6.99,
+      "service_ms": 18.73,
+      "ocr_ms": 473.32,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 655.56,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 402.17,
+          "inference_time_ms": 388.85,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x237"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 469.97,
+          "inference_time_ms": 67.27,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:57.103617+00:00",
+      "frame_index": 58,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.95,
+      "segment_ms": 150.12,
+      "preview_ms": 7.34,
+      "service_ms": 14.46,
+      "ocr_ms": 533.08,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 715.0,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 530.89,
+          "inference_time_ms": 408.49,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x237"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 120.99,
+          "inference_time_ms": 86.82,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:58.136750+00:00",
+      "frame_index": 59,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.6,
+      "segment_ms": 134.32,
+      "preview_ms": 5.47,
+      "service_ms": 26.59,
+      "ocr_ms": 566.94,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 743.99,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 563.59,
+          "inference_time_ms": 454.85,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 562.87,
+          "inference_time_ms": 73.52,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x207"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:45:59.070110+00:00",
+      "frame_index": 60,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 11.0,
+      "segment_ms": 127.58,
+      "preview_ms": 5.38,
+      "service_ms": 2.39,
+      "ocr_ms": 529.53,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 675.92,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 449.85,
+          "inference_time_ms": 443.43,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 527.54,
+          "inference_time_ms": 75.13,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x191"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:00.081018+00:00",
+      "frame_index": 61,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 11.64,
+      "segment_ms": 145.8,
+      "preview_ms": 4.52,
+      "service_ms": 16.53,
+      "ocr_ms": 510.35,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 688.91,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 404.02,
+          "inference_time_ms": 393.77,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x237"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 507.21,
+          "inference_time_ms": 99.46,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x190"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:01.521311+00:00",
+      "frame_index": 62,
+      "request_ms": 0.01,
+      "frame_stable": false,
+      "decode_ms": 9.42,
+      "segment_ms": 93.22,
+      "preview_ms": 6.66,
+      "service_ms": 16.81,
+      "ocr_ms": 481.87,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 608.04,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 480.58,
+          "inference_time_ms": 371.93,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x239"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 480.25,
+          "inference_time_ms": 87.87,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x200"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:02.644891+00:00",
+      "frame_index": 63,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.06,
+      "segment_ms": 127.88,
+      "preview_ms": 6.38,
+      "service_ms": 2.2,
+      "ocr_ms": 571.33,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 717.9,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 569.61,
+          "inference_time_ms": 444.4,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 569.52,
+          "inference_time_ms": 91.83,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x200"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:03.620333+00:00",
+      "frame_index": 64,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.31,
+      "segment_ms": 116.23,
+      "preview_ms": 6.85,
+      "service_ms": 15.49,
+      "ocr_ms": 539.17,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 687.09,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 537.76,
+          "inference_time_ms": 439.53,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 537.36,
+          "inference_time_ms": 77.84,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:04.574736+00:00",
+      "frame_index": 65,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.45,
+      "segment_ms": 111.69,
+      "preview_ms": 6.3,
+      "service_ms": 25.47,
+      "ocr_ms": 492.84,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 645.79,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 385.93,
+          "inference_time_ms": 379.7,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 490.98,
+          "inference_time_ms": 102.75,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x187"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:05.558556+00:00",
+      "frame_index": 66,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.49,
+      "segment_ms": 105.24,
+      "preview_ms": 6.42,
+      "service_ms": 18.91,
+      "ocr_ms": 493.24,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 633.35,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 491.45,
+          "inference_time_ms": 396.25,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 491.38,
+          "inference_time_ms": 76.24,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:06.521654+00:00",
+      "frame_index": 67,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.55,
+      "segment_ms": 118.85,
+      "preview_ms": 6.7,
+      "service_ms": 14.46,
+      "ocr_ms": 455.45,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 605.06,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 454.09,
+          "inference_time_ms": 447.92,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 76.24,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:07.647812+00:00",
+      "frame_index": 68,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.37,
+      "segment_ms": 116.65,
+      "preview_ms": 7.47,
+      "service_ms": 21.13,
+      "ocr_ms": 551.17,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 706.86,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 549.58,
+          "inference_time_ms": 444.06,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 103.92,
+          "inference_time_ms": 96.15,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x193"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:08.580306+00:00",
+      "frame_index": 69,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 10.16,
+      "segment_ms": 111.58,
+      "preview_ms": 6.62,
+      "service_ms": 16.96,
+      "ocr_ms": 501.02,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 646.4,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 499.67,
+          "inference_time_ms": 402.9,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 94.87,
+          "inference_time_ms": 88.67,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x194"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:09.633535+00:00",
+      "frame_index": 70,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.98,
+      "segment_ms": 129.35,
+      "preview_ms": 7.34,
+      "service_ms": 23.44,
+      "ocr_ms": 538.6,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 708.75,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 537.14,
+          "inference_time_ms": 423.17,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 111.82,
+          "inference_time_ms": 104.41,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:10.647122+00:00",
+      "frame_index": 71,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.86,
+      "segment_ms": 116.54,
+      "preview_ms": 6.99,
+      "service_ms": 20.82,
+      "ocr_ms": 553.77,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 709.04,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 552.44,
+          "inference_time_ms": 444.24,
+          "preprocess_variant": "blackhat",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 106.52,
+          "inference_time_ms": 99.88,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x201"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:11.616755+00:00",
+      "frame_index": 72,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.83,
+      "segment_ms": 132.28,
+      "preview_ms": 7.28,
+      "service_ms": 2.15,
+      "ocr_ms": 526.58,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 678.17,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 427.57,
+          "inference_time_ms": 420.91,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 524.75,
+          "inference_time_ms": 96.24,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x190"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:12.640961+00:00",
+      "frame_index": 73,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.51,
+      "segment_ms": 125.13,
+      "preview_ms": 7.28,
+      "service_ms": 22.55,
+      "ocr_ms": 546.25,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 710.77,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 544.81,
+          "inference_time_ms": 450.52,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 92.86,
+          "inference_time_ms": 74.93,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:13.578369+00:00",
+      "frame_index": 74,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.45,
+      "segment_ms": 106.44,
+      "preview_ms": 6.43,
+      "service_ms": 2.16,
+      "ocr_ms": 521.67,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 647.19,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 520.36,
+          "inference_time_ms": 403.73,
+          "preprocess_variant": "laser_bright",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 115.06,
+          "inference_time_ms": 85.39,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x190"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:14.625547+00:00",
+      "frame_index": 75,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.29,
+      "segment_ms": 121.93,
+      "preview_ms": 7.16,
+      "service_ms": 13.28,
+      "ocr_ms": 543.3,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 696.02,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 541.97,
+          "inference_time_ms": 427.05,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 541.42,
+          "inference_time_ms": 95.65,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x195"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:15.667098+00:00",
+      "frame_index": 76,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.86,
+      "segment_ms": 132.8,
+      "preview_ms": 6.75,
+      "service_ms": 23.32,
+      "ocr_ms": 546.11,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 718.89,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 544.47,
+          "inference_time_ms": 427.27,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 544.13,
+          "inference_time_ms": 96.25,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x194"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:16.499478+00:00",
+      "frame_index": 77,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.04,
+      "segment_ms": 138.63,
+      "preview_ms": 6.47,
+      "service_ms": 15.66,
+      "ocr_ms": 394.53,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 565.37,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 393.2,
+          "inference_time_ms": 375.23,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 96.25,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:17.606375+00:00",
+      "frame_index": 78,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.99,
+      "segment_ms": 113.55,
+      "preview_ms": 7.33,
+      "service_ms": 16.93,
+      "ocr_ms": 518.12,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 665.98,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 427.77,
+          "inference_time_ms": 421.68,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 515.93,
+          "inference_time_ms": 86.63,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:18.530745+00:00",
+      "frame_index": 79,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.87,
+      "segment_ms": 131.4,
+      "preview_ms": 6.8,
+      "service_ms": 18.38,
+      "ocr_ms": 426.5,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 594.01,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 425.18,
+          "inference_time_ms": 407.49,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 86.63,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:19.603194+00:00",
+      "frame_index": 80,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.46,
+      "segment_ms": 113.29,
+      "preview_ms": 6.76,
+      "service_ms": 14.6,
+      "ocr_ms": 515.93,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 661.08,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 435.56,
+          "inference_time_ms": 427.98,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 514.23,
+          "inference_time_ms": 77.58,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x213"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:20.565644+00:00",
+      "frame_index": 81,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.13,
+      "segment_ms": 143.13,
+      "preview_ms": 7.36,
+      "service_ms": 22.11,
+      "ocr_ms": 446.09,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 628.86,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 444.81,
+          "inference_time_ms": 427.89,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 86.63,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:21.595566+00:00",
+      "frame_index": 82,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.23,
+      "segment_ms": 124.81,
+      "preview_ms": 6.42,
+      "service_ms": 23.44,
+      "ocr_ms": 503.46,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 668.41,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 502.0,
+          "inference_time_ms": 398.92,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 100.77,
+          "inference_time_ms": 83.29,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:22.628346+00:00",
+      "frame_index": 83,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 14.97,
+      "segment_ms": 127.2,
+      "preview_ms": 7.35,
+      "service_ms": 12.28,
+      "ocr_ms": 521.23,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 683.11,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 519.73,
+          "inference_time_ms": 433.61,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 86.23,
+          "inference_time_ms": 78.03,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x212"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:23.634815+00:00",
+      "frame_index": 84,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.83,
+      "segment_ms": 116.51,
+      "preview_ms": 6.82,
+      "service_ms": 11.52,
+      "ocr_ms": 544.57,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 690.3,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 543.19,
+          "inference_time_ms": 442.18,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 98.73,
+          "inference_time_ms": 80.92,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:24.607886+00:00",
+      "frame_index": 85,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.33,
+      "segment_ms": 118.09,
+      "preview_ms": 6.46,
+      "service_ms": 18.24,
+      "ocr_ms": 529.49,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 682.88,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 528.15,
+          "inference_time_ms": 435.17,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 91.33,
+          "inference_time_ms": 73.72,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:25.609422+00:00",
+      "frame_index": 86,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.78,
+      "segment_ms": 102.57,
+      "preview_ms": 6.52,
+      "service_ms": 24.24,
+      "ocr_ms": 535.07,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 678.23,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 442.26,
+          "inference_time_ms": 435.56,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 533.49,
+          "inference_time_ms": 89.2,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x198"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:26.611746+00:00",
+      "frame_index": 87,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.58,
+      "segment_ms": 121.51,
+      "preview_ms": 6.82,
+      "service_ms": 23.15,
+      "ocr_ms": 504.87,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 666.99,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 502.81,
+          "inference_time_ms": 404.29,
+          "preprocess_variant": "original",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 502.84,
+          "inference_time_ms": 78.77,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x186"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:27.636934+00:00",
+      "frame_index": 88,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.83,
+      "segment_ms": 116.94,
+      "preview_ms": 6.81,
+      "service_ms": 13.21,
+      "ocr_ms": 545.72,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 693.57,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 441.02,
+          "inference_time_ms": 434.23,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 544.1,
+          "inference_time_ms": 101.59,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:28.319770+00:00",
+      "frame_index": 89,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.23,
+      "segment_ms": 150.14,
+      "preview_ms": 6.77,
+      "service_ms": 15.87,
+      "ocr_ms": 208.35,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 391.41,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 122.15,
+          "inference_time_ms": 104.62,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 206.67,
+          "inference_time_ms": 83.61,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:29.575765+00:00",
+      "frame_index": 90,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.97,
+      "segment_ms": 141.34,
+      "preview_ms": 6.81,
+      "service_ms": 20.67,
+      "ocr_ms": 464.07,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 642.91,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 462.67,
+          "inference_time_ms": 456.33,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 78.77,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:30.597889+00:00",
+      "frame_index": 91,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.84,
+      "segment_ms": 106.02,
+      "preview_ms": 7.18,
+      "service_ms": 16.78,
+      "ocr_ms": 526.48,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 666.36,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 524.16,
+          "inference_time_ms": 414.46,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 524.24,
+          "inference_time_ms": 88.69,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x187"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:31.276604+00:00",
+      "frame_index": 92,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.27,
+      "segment_ms": 117.16,
+      "preview_ms": 6.85,
+      "service_ms": 27.39,
+      "ocr_ms": 184.63,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 345.34,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 93.67,
+          "inference_time_ms": 86.79,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x244"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 182.41,
+          "inference_time_ms": 87.43,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:46:32.600505+00:00",
+      "frame_index": 93,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.0,
+      "segment_ms": 114.01,
+      "preview_ms": 7.48,
+      "service_ms": 15.16,
+      "ocr_ms": 523.0,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 669.72,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 520.96,
+          "inference_time_ms": 423.25,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x245"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 520.76,
+          "inference_time_ms": 77.53,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:47:12.856800+00:00",
+      "frame_index": 94,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.38,
+      "segment_ms": 106.84,
+      "preview_ms": 7.25,
+      "service_ms": 11.92,
+      "ocr_ms": 775.61,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 911.05,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 773.86,
+          "inference_time_ms": 484.27,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x237"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 287.85,
+          "inference_time_ms": 281.39,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x186"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:47:14.621190+00:00",
+      "frame_index": 95,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.79,
+      "segment_ms": 129.87,
+      "preview_ms": 7.22,
+      "service_ms": 14.67,
+      "ocr_ms": 521.59,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 684.2,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 519.94,
+          "inference_time_ms": 409.02,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 519.81,
+          "inference_time_ms": 90.46,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x215"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:47:15.624257+00:00",
+      "frame_index": 96,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.9,
+      "segment_ms": 118.06,
+      "preview_ms": 6.79,
+      "service_ms": 2.28,
+      "ocr_ms": 558.96,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 696.05,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 472.84,
+          "inference_time_ms": 466.19,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 557.03,
+          "inference_time_ms": 83.53,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x193"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:47:16.610619+00:00",
+      "frame_index": 97,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.33,
+      "segment_ms": 107.68,
+      "preview_ms": 6.49,
+      "service_ms": 17.51,
+      "ocr_ms": 528.14,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 670.2,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 439.53,
+          "inference_time_ms": 432.87,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 526.15,
+          "inference_time_ms": 85.36,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x191"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:48:16.914536+00:00",
+      "frame_index": 98,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.78,
+      "segment_ms": 120.55,
+      "preview_ms": 6.58,
+      "service_ms": 25.22,
+      "ocr_ms": 816.25,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 978.44,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 701.91,
+          "inference_time_ms": 694.98,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x244"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 814.03,
+          "inference_time_ms": 110.64,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x191"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:48:18.318959+00:00",
+      "frame_index": 99,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.52,
+      "segment_ms": 144.21,
+      "preview_ms": 6.65,
+      "service_ms": 2.11,
+      "ocr_ms": 201.95,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 365.5,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 94.93,
+          "inference_time_ms": 87.93,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x244"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 199.95,
+          "inference_time_ms": 104.3,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x193"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:48:19.301923+00:00",
+      "frame_index": 100,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.13,
+      "segment_ms": 123.43,
+      "preview_ms": 7.08,
+      "service_ms": 2.15,
+      "ocr_ms": 219.52,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 362.4,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 218.12,
+          "inference_time_ms": 92.12,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 217.96,
+          "inference_time_ms": 94.3,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:48:20.579475+00:00",
+      "frame_index": 101,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.03,
+      "segment_ms": 104.05,
+      "preview_ms": 6.76,
+      "service_ms": 2.08,
+      "ocr_ms": 519.06,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 642.02,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 422.21,
+          "inference_time_ms": 415.23,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x244"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 517.05,
+          "inference_time_ms": 94.13,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:48:39.725669+00:00",
+      "frame_index": 102,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.41,
+      "segment_ms": 106.05,
+      "preview_ms": 6.77,
+      "service_ms": 19.99,
+      "ocr_ms": 638.39,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 780.64,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 636.61,
+          "inference_time_ms": 338.14,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x191"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 636.33,
+          "inference_time_ms": 258.58,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x186"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:48:40.915068+00:00",
+      "frame_index": 103,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 8.99,
+      "segment_ms": 109.22,
+      "preview_ms": 6.86,
+      "service_ms": 27.73,
+      "ocr_ms": 814.59,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 967.45,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 369.59,
+          "inference_time_ms": 351.82,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x188"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 812.85,
+          "inference_time_ms": 442.18,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x185"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:48:42.501385+00:00",
+      "frame_index": 104,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.83,
+      "segment_ms": 111.19,
+      "preview_ms": 6.95,
+      "service_ms": 2.21,
+      "ocr_ms": 433.52,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 563.75,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 431.91,
+          "inference_time_ms": 426.24,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x237"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 94.13,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:13.950339+00:00",
+      "frame_index": 105,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.78,
+      "segment_ms": 136.62,
+      "preview_ms": 7.24,
+      "service_ms": 21.05,
+      "ocr_ms": 836.7,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 1011.44,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 835.29,
+          "inference_time_ms": 569.14,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 264.65,
+          "inference_time_ms": 247.06,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x187"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:15.638218+00:00",
+      "frame_index": 106,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.2,
+      "segment_ms": 157.54,
+      "preview_ms": 6.48,
+      "service_ms": 15.35,
+      "ocr_ms": 505.03,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 694.66,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 419.69,
+          "inference_time_ms": 412.96,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 503.19,
+          "inference_time_ms": 82.46,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x214"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:16.706931+00:00",
+      "frame_index": 107,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.56,
+      "segment_ms": 147.99,
+      "preview_ms": 6.7,
+      "service_ms": 23.79,
+      "ocr_ms": 584.43,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 773.53,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 582.97,
+          "inference_time_ms": 456.54,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 124.98,
+          "inference_time_ms": 107.8,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x186"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:17.617310+00:00",
+      "frame_index": 108,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 13.88,
+      "segment_ms": 129.22,
+      "preview_ms": 6.83,
+      "service_ms": 22.01,
+      "ocr_ms": 498.9,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 670.9,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 497.42,
+          "inference_time_ms": 394.56,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 497.04,
+          "inference_time_ms": 83.12,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x189"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:18.611108+00:00",
+      "frame_index": 109,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.34,
+      "segment_ms": 144.22,
+      "preview_ms": 6.84,
+      "service_ms": 21.87,
+      "ocr_ms": 474.67,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 657.99,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 385.33,
+          "inference_time_ms": 379.05,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 472.99,
+          "inference_time_ms": 85.19,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x210"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:19.554985+00:00",
+      "frame_index": 110,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.67,
+      "segment_ms": 121.1,
+      "preview_ms": 6.44,
+      "service_ms": 2.21,
+      "ocr_ms": 484.59,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 624.06,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 389.68,
+          "inference_time_ms": 383.62,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 482.53,
+          "inference_time_ms": 91.66,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x214"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:20.510768+00:00",
+      "frame_index": 111,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.83,
+      "segment_ms": 127.5,
+      "preview_ms": 6.83,
+      "service_ms": 24.32,
+      "ocr_ms": 405.7,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 575.24,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 404.2,
+          "inference_time_ms": 397.14,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 91.66,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:21.310111+00:00",
+      "frame_index": 112,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.94,
+      "segment_ms": 149.67,
+      "preview_ms": 6.71,
+      "service_ms": 2.31,
+      "ocr_ms": 205.75,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 374.43,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 118.0,
+          "inference_time_ms": 110.21,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 203.47,
+          "inference_time_ms": 83.96,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x208"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:22.587416+00:00",
+      "frame_index": 113,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.33,
+      "segment_ms": 131.54,
+      "preview_ms": 6.48,
+      "service_ms": 2.37,
+      "ocr_ms": 495.13,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 645.91,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 493.79,
+          "inference_time_ms": 390.8,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 101.54,
+          "inference_time_ms": 76.83,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x211"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:23.606295+00:00",
+      "frame_index": 114,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 13.18,
+      "segment_ms": 135.71,
+      "preview_ms": 6.61,
+      "service_ms": 16.17,
+      "ocr_ms": 473.04,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 644.76,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 471.6,
+          "inference_time_ms": 452.57,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 76.83,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:24.561813+00:00",
+      "frame_index": 115,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 10.37,
+      "segment_ms": 123.56,
+      "preview_ms": 6.93,
+      "service_ms": 18.69,
+      "ocr_ms": 458.36,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 617.96,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 456.91,
+          "inference_time_ms": 439.26,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 76.83,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:25.581181+00:00",
+      "frame_index": 116,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.68,
+      "segment_ms": 118.57,
+      "preview_ms": 7.22,
+      "service_ms": 22.21,
+      "ocr_ms": 464.49,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 622.23,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 463.08,
+          "inference_time_ms": 445.45,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 76.83,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:26.636989+00:00",
+      "frame_index": 117,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 10.06,
+      "segment_ms": 126.78,
+      "preview_ms": 6.55,
+      "service_ms": 13.34,
+      "ocr_ms": 537.62,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 694.4,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 444.84,
+          "inference_time_ms": 438.75,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 535.59,
+          "inference_time_ms": 89.34,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x205"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:27.635470+00:00",
+      "frame_index": 118,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.29,
+      "segment_ms": 120.23,
+      "preview_ms": 6.54,
+      "service_ms": 15.47,
+      "ocr_ms": 549.0,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 701.6,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 453.19,
+          "inference_time_ms": 446.81,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 547.18,
+          "inference_time_ms": 92.36,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x200"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:28.683024+00:00",
+      "frame_index": 119,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.01,
+      "segment_ms": 129.37,
+      "preview_ms": 7.12,
+      "service_ms": 11.71,
+      "ocr_ms": 578.82,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 737.08,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 577.04,
+          "inference_time_ms": 475.09,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 576.96,
+          "inference_time_ms": 81.67,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x211"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:29.596013+00:00",
+      "frame_index": 120,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.33,
+      "segment_ms": 120.8,
+      "preview_ms": 6.69,
+      "service_ms": 23.35,
+      "ocr_ms": 504.31,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 665.53,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 502.99,
+          "inference_time_ms": 485.19,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x239"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 81.67,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:30.664560+00:00",
+      "frame_index": 121,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.38,
+      "segment_ms": 130.04,
+      "preview_ms": 6.46,
+      "service_ms": 2.19,
+      "ocr_ms": 569.29,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 718.43,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 568.03,
+          "inference_time_ms": 462.89,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 567.52,
+          "inference_time_ms": 86.4,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x209"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:31.634462+00:00",
+      "frame_index": 122,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 11.44,
+      "segment_ms": 125.96,
+      "preview_ms": 6.78,
+      "service_ms": 15.46,
+      "ocr_ms": 540.51,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 700.19,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 539.18,
+          "inference_time_ms": 427.19,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 110.16,
+          "inference_time_ms": 91.9,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x208"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:32.549470+00:00",
+      "frame_index": 123,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.25,
+      "segment_ms": 120.61,
+      "preview_ms": 6.92,
+      "service_ms": 16.89,
+      "ocr_ms": 456.51,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 611.24,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 455.11,
+          "inference_time_ms": 436.53,
+          "preprocess_variant": "blackhat",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 91.9,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:33.537126+00:00",
+      "frame_index": 124,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.24,
+      "segment_ms": 127.47,
+      "preview_ms": 6.48,
+      "service_ms": 2.62,
+      "ocr_ms": 457.96,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 604.83,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 456.61,
+          "inference_time_ms": 440.35,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 91.9,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:34.630898+00:00",
+      "frame_index": 125,
+      "request_ms": 0.01,
+      "frame_stable": true,
+      "decode_ms": 10.23,
+      "segment_ms": 125.44,
+      "preview_ms": 7.62,
+      "service_ms": 2.18,
+      "ocr_ms": 550.17,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 695.7,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 451.69,
+          "inference_time_ms": 430.4,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 548.02,
+          "inference_time_ms": 95.11,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x215"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:35.653089+00:00",
+      "frame_index": 126,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.73,
+      "segment_ms": 111.76,
+      "preview_ms": 6.79,
+      "service_ms": 14.5,
+      "ocr_ms": 563.4,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 707.23,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 562.0,
+          "inference_time_ms": 445.15,
+          "preprocess_variant": "laser_bright",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 115.17,
+          "inference_time_ms": 85.56,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x210"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:36.268882+00:00",
+      "frame_index": 127,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.31,
+      "segment_ms": 111.68,
+      "preview_ms": 7.19,
+      "service_ms": 2.38,
+      "ocr_ms": 182.45,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 314.06,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 92.6,
+          "inference_time_ms": 85.64,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 180.82,
+          "inference_time_ms": 87.66,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x210"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:37.705741+00:00",
+      "frame_index": 128,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.69,
+      "segment_ms": 126.95,
+      "preview_ms": 7.57,
+      "service_ms": 24.82,
+      "ocr_ms": 604.6,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 774.69,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 602.94,
+          "inference_time_ms": 497.49,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 602.83,
+          "inference_time_ms": 85.36,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x211"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:38.638077+00:00",
+      "frame_index": 129,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.94,
+      "segment_ms": 131.94,
+      "preview_ms": 7.02,
+      "service_ms": 22.07,
+      "ocr_ms": 521.07,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 692.08,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 428.51,
+          "inference_time_ms": 421.43,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 519.17,
+          "inference_time_ms": 88.75,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x205"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:39.648254+00:00",
+      "frame_index": 130,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.93,
+      "segment_ms": 115.1,
+      "preview_ms": 7.35,
+      "service_ms": 13.41,
+      "ocr_ms": 564.14,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 709.97,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 562.73,
+          "inference_time_ms": 464.07,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 95.37,
+          "inference_time_ms": 88.77,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x211"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:40.613833+00:00",
+      "frame_index": 131,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 11.03,
+      "segment_ms": 127.45,
+      "preview_ms": 7.18,
+      "service_ms": 2.15,
+      "ocr_ms": 516.63,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 664.49,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 442.29,
+          "inference_time_ms": 436.18,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 514.94,
+          "inference_time_ms": 71.33,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x208"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:41.681204+00:00",
+      "frame_index": 132,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 11.19,
+      "segment_ms": 127.59,
+      "preview_ms": 6.61,
+      "service_ms": 23.48,
+      "ocr_ms": 567.15,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 736.07,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 468.76,
+          "inference_time_ms": 450.14,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 565.1,
+          "inference_time_ms": 94.66,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x210"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:42.612565+00:00",
+      "frame_index": 133,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.28,
+      "segment_ms": 120.15,
+      "preview_ms": 7.07,
+      "service_ms": 26.1,
+      "ocr_ms": 515.37,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 679.03,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 513.81,
+          "inference_time_ms": 422.21,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 90.03,
+          "inference_time_ms": 83.24,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x206"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:43.587157+00:00",
+      "frame_index": 134,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.98,
+      "segment_ms": 143.32,
+      "preview_ms": 6.47,
+      "service_ms": 16.19,
+      "ocr_ms": 456.11,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 633.12,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 454.79,
+          "inference_time_ms": 449.01,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 83.24,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:44.521258+00:00",
+      "frame_index": 135,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.99,
+      "segment_ms": 118.39,
+      "preview_ms": 6.71,
+      "service_ms": 18.64,
+      "ocr_ms": 439.96,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 594.74,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 438.62,
+          "inference_time_ms": 432.44,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 83.24,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:45.578523+00:00",
+      "frame_index": 136,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.2,
+      "segment_ms": 131.56,
+      "preview_ms": 8.24,
+      "service_ms": 25.68,
+      "ocr_ms": 467.03,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 642.76,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 465.61,
+          "inference_time_ms": 448.38,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 83.24,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:46.500816+00:00",
+      "frame_index": 137,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.95,
+      "segment_ms": 124.65,
+      "preview_ms": 6.91,
+      "service_ms": 19.81,
+      "ocr_ms": 408.37,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 569.75,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 406.85,
+          "inference_time_ms": 388.58,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x237"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 83.24,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:47.644963+00:00",
+      "frame_index": 138,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.93,
+      "segment_ms": 131.93,
+      "preview_ms": 7.31,
+      "service_ms": 2.23,
+      "ocr_ms": 560.38,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 711.83,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 480.1,
+          "inference_time_ms": 455.69,
+          "preprocess_variant": "blackhat",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 558.71,
+          "inference_time_ms": 77.57,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x211"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:48.680060+00:00",
+      "frame_index": 139,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 11.02,
+      "segment_ms": 138.7,
+      "preview_ms": 7.2,
+      "service_ms": 2.34,
+      "ocr_ms": 572.99,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 732.3,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 485.12,
+          "inference_time_ms": 477.4,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 571.31,
+          "inference_time_ms": 83.86,
           "preprocess_variant": "laser_dark",
           "ocr_input_size": "576x217"
         }
       ]
     },
     {
-      "ts": "2026-07-19T07:11:46.606053+00:00",
-      "frame_index": 19,
-      "request_ms": 0.0,
-      "frame_stable": false,
-      "decode_ms": 15.4,
-      "segment_ms": 111.25,
-      "preview_ms": 7.35,
-      "service_ms": 36.27,
-      "ocr_ms": 185.73,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 356.09,
-      "chips": [
-        {
-          "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 184.35,
-          "inference_time_ms": 160.03,
-          "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x223"
-        }
-      ]
-    },
-    {
-      "ts": "2026-07-19T07:11:47.079386+00:00",
-      "frame_index": 20,
+      "ts": "2026-08-21T09:49:49.107843+00:00",
+      "frame_index": 140,
       "request_ms": 0.0,
       "frame_stable": true,
-      "decode_ms": 12.13,
-      "segment_ms": 105.28,
-      "preview_ms": 7.29,
-      "service_ms": 12.92,
-      "ocr_ms": 184.17,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 321.84,
+      "decode_ms": 10.21,
+      "segment_ms": 138.64,
+      "preview_ms": 7.05,
+      "service_ms": 15.0,
+      "ocr_ms": 0.85,
+      "cache_hits": 2,
+      "ocr_real_count": 0,
+      "total_ms": 171.82,
       "chips": [
         {
           "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 182.59,
-          "inference_time_ms": 149.35,
-          "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x223"
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 477.4,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 83.24,
+          "preprocess_variant": null,
+          "ocr_input_size": null
         }
       ]
     },
     {
-      "ts": "2026-07-19T07:11:47.646450+00:00",
-      "frame_index": 21,
-      "request_ms": 0.01,
-      "frame_stable": true,
-      "decode_ms": 18.42,
-      "segment_ms": 110.52,
-      "preview_ms": 6.98,
-      "service_ms": 22.63,
-      "ocr_ms": 236.08,
-      "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 394.69,
-      "chips": [
-        {
-          "index": 1,
-          "cached": false,
-          "ocr_wall_ms": 234.1,
-          "inference_time_ms": 201.24,
-          "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x223"
-        }
-      ]
-    },
-    {
-      "ts": "2026-07-19T07:11:51.627295+00:00",
-      "frame_index": 22,
-      "request_ms": 0.01,
+      "ts": "2026-08-21T09:49:53.858346+00:00",
+      "frame_index": 141,
+      "request_ms": 0.0,
       "frame_stable": false,
-      "decode_ms": 17.1,
-      "segment_ms": 91.23,
-      "preview_ms": 7.91,
-      "service_ms": 25.66,
-      "ocr_ms": 232.98,
+      "decode_ms": 9.8,
+      "segment_ms": 105.66,
+      "preview_ms": 6.71,
+      "service_ms": 24.93,
+      "ocr_ms": 762.02,
       "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 374.93,
+      "ocr_real_count": 2,
+      "total_ms": 909.18,
       "chips": [
         {
           "index": 1,
           "cached": false,
-          "ocr_wall_ms": 231.28,
-          "inference_time_ms": 211.82,
+          "ocr_wall_ms": 672.05,
+          "inference_time_ms": 664.57,
           "preprocess_variant": "laser_dark",
-          "ocr_input_size": "576x216"
+          "ocr_input_size": "576x239"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 759.92,
+          "inference_time_ms": 87.73,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x188"
         }
       ]
     },
     {
-      "ts": "2026-07-19T07:11:52.644388+00:00",
-      "frame_index": 23,
-      "request_ms": 0.01,
+      "ts": "2026-08-21T09:49:55.616512+00:00",
+      "frame_index": 142,
+      "request_ms": 0.0,
       "frame_stable": false,
-      "decode_ms": 20.47,
-      "segment_ms": 82.56,
-      "preview_ms": 8.1,
-      "service_ms": 16.74,
-      "ocr_ms": 767.83,
+      "decode_ms": 9.51,
+      "segment_ms": 129.4,
+      "preview_ms": 6.97,
+      "service_ms": 2.08,
+      "ocr_ms": 530.72,
       "cache_hits": 0,
-      "ocr_real_count": 1,
-      "total_ms": 895.78,
+      "ocr_real_count": 2,
+      "total_ms": 678.74,
       "chips": [
         {
           "index": 1,
           "cached": false,
-          "ocr_wall_ms": 765.8,
-          "inference_time_ms": 732.73,
+          "ocr_wall_ms": 438.82,
+          "inference_time_ms": 432.15,
           "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 529.13,
+          "inference_time_ms": 88.75,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x195"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:56.201399+00:00",
+      "frame_index": 143,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.87,
+      "segment_ms": 130.77,
+      "preview_ms": 7.29,
+      "service_ms": 2.24,
+      "ocr_ms": 110.42,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 260.65,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 432.15,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 108.83,
+          "inference_time_ms": 92.74,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:49:57.101515+00:00",
+      "frame_index": 144,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.37,
+      "segment_ms": 129.2,
+      "preview_ms": 7.27,
+      "service_ms": 13.65,
+      "ocr_ms": 0.8,
+      "cache_hits": 2,
+      "ocr_real_count": 0,
+      "total_ms": 161.34,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 432.15,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 92.74,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:50:04.915048+00:00",
+      "frame_index": 145,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.58,
+      "segment_ms": 110.51,
+      "preview_ms": 6.64,
+      "service_ms": 25.12,
+      "ocr_ms": 832.56,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 984.46,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 830.62,
+          "inference_time_ms": 556.21,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 272.63,
+          "inference_time_ms": 264.83,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x195"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:50:06.677700+00:00",
+      "frame_index": 146,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.73,
+      "segment_ms": 145.83,
+      "preview_ms": 8.22,
+      "service_ms": 26.08,
+      "ocr_ms": 544.33,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 735.25,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 450.61,
+          "inference_time_ms": 444.04,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 542.29,
+          "inference_time_ms": 90.0,
+          "preprocess_variant": "laser_dark",
           "ocr_input_size": "576x202"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:50:07.624610+00:00",
+      "frame_index": 147,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.9,
+      "segment_ms": 123.84,
+      "preview_ms": 6.93,
+      "service_ms": 24.51,
+      "ocr_ms": 527.09,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 692.31,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 525.3,
+          "inference_time_ms": 433.41,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 90.03,
+          "inference_time_ms": 82.66,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x198"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:50:08.178453+00:00",
+      "frame_index": 148,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.89,
+      "segment_ms": 114.56,
+      "preview_ms": 6.69,
+      "service_ms": 16.03,
+      "ocr_ms": 101.94,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 249.17,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 433.41,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 100.57,
+          "inference_time_ms": 82.86,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x193"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:50:09.185823+00:00",
+      "frame_index": 149,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.26,
+      "segment_ms": 130.42,
+      "preview_ms": 6.72,
+      "service_ms": 18.08,
+      "ocr_ms": 92.36,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 257.9,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 433.41,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 91.01,
+          "inference_time_ms": 85.27,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x193"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:50:10.186224+00:00",
+      "frame_index": 150,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.45,
+      "segment_ms": 117.31,
+      "preview_ms": 6.88,
+      "service_ms": 2.31,
+      "ocr_ms": 113.5,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 250.51,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 433.41,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 111.83,
+          "inference_time_ms": 105.2,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x193"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:50:12.725021+00:00",
+      "frame_index": 151,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.71,
+      "segment_ms": 93.94,
+      "preview_ms": 6.94,
+      "service_ms": 2.22,
+      "ocr_ms": 673.04,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 785.9,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 670.85,
+          "inference_time_ms": 560.7,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 670.8,
+          "inference_time_ms": 83.0,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:50:13.611537+00:00",
+      "frame_index": 152,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.67,
+      "segment_ms": 97.13,
+      "preview_ms": 6.56,
+      "service_ms": 22.2,
+      "ocr_ms": 549.93,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 686.54,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 547.99,
+          "inference_time_ms": 454.82,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 90.32,
+          "inference_time_ms": 84.07,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x190"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:51:31.916793+00:00",
+      "frame_index": 153,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.9,
+      "segment_ms": 111.62,
+      "preview_ms": 6.51,
+      "service_ms": 13.25,
+      "ocr_ms": 830.67,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 972.0,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 736.9,
+          "inference_time_ms": 729.5,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x237"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 828.72,
+          "inference_time_ms": 90.94,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x187"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:51:33.201049+00:00",
+      "frame_index": 154,
+      "request_ms": 0.01,
+      "frame_stable": false,
+      "decode_ms": 10.39,
+      "segment_ms": 122.5,
+      "preview_ms": 6.85,
+      "service_ms": 18.48,
+      "ocr_ms": 106.62,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 264.91,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 454.82,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 105.23,
+          "inference_time_ms": 87.08,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:51:34.266836+00:00",
+      "frame_index": 155,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.12,
+      "segment_ms": 141.63,
+      "preview_ms": 6.72,
+      "service_ms": 2.14,
+      "ocr_ms": 180.68,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 341.35,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 454.82,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 179.0,
+          "inference_time_ms": 173.44,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:52:11.924696+00:00",
+      "frame_index": 156,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.78,
+      "segment_ms": 127.77,
+      "preview_ms": 7.11,
+      "service_ms": 14.3,
+      "ocr_ms": 830.17,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 990.18,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 752.36,
+          "inference_time_ms": 745.83,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 828.66,
+          "inference_time_ms": 75.2,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x196"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:52:13.197780+00:00",
+      "frame_index": 157,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.88,
+      "segment_ms": 144.92,
+      "preview_ms": 7.02,
+      "service_ms": 2.17,
+      "ocr_ms": 90.63,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 255.67,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 454.82,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 88.98,
+          "inference_time_ms": 82.5,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:52:54.469790+00:00",
+      "frame_index": 158,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.83,
+      "segment_ms": 135.0,
+      "preview_ms": 6.46,
+      "service_ms": 24.32,
+      "ocr_ms": 347.98,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 524.64,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 263.03,
+          "inference_time_ms": 255.77,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x241"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 346.08,
+          "inference_time_ms": 81.96,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x187"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:52:55.603433+00:00",
+      "frame_index": 159,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.45,
+      "segment_ms": 110.52,
+      "preview_ms": 7.45,
+      "service_ms": 13.24,
+      "ocr_ms": 514.4,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 655.12,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 512.39,
+          "inference_time_ms": 413.33,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x244"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 97.22,
+          "inference_time_ms": 90.54,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x193"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:52:56.525326+00:00",
+      "frame_index": 160,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.41,
+      "segment_ms": 93.97,
+      "preview_ms": 6.55,
+      "service_ms": 2.21,
+      "ocr_ms": 491.47,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 603.65,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 489.85,
+          "inference_time_ms": 374.75,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 489.59,
+          "inference_time_ms": 83.09,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x187"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:52:57.496173+00:00",
+      "frame_index": 161,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.43,
+      "segment_ms": 101.79,
+      "preview_ms": 6.41,
+      "service_ms": 25.87,
+      "ocr_ms": 420.13,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 563.69,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 418.79,
+          "inference_time_ms": 412.71,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x237"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 83.09,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:52:58.305543+00:00",
+      "frame_index": 162,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 10.27,
+      "segment_ms": 135.26,
+      "preview_ms": 7.37,
+      "service_ms": 2.34,
+      "ocr_ms": 202.57,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 357.85,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 201.08,
+          "inference_time_ms": 96.84,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 101.87,
+          "inference_time_ms": 95.6,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x189"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:52:59.560969+00:00",
+      "frame_index": 163,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.96,
+      "segment_ms": 110.25,
+      "preview_ms": 6.55,
+      "service_ms": 2.09,
+      "ocr_ms": 493.0,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 622.89,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 395.46,
+          "inference_time_ms": 389.03,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 491.05,
+          "inference_time_ms": 94.59,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x187"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:00.583092+00:00",
+      "frame_index": 164,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.89,
+      "segment_ms": 133.5,
+      "preview_ms": 6.37,
+      "service_ms": 20.36,
+      "ocr_ms": 486.81,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 656.98,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 485.29,
+          "inference_time_ms": 395.67,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 87.99,
+          "inference_time_ms": 81.01,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x190"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:01.495304+00:00",
+      "frame_index": 165,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.91,
+      "segment_ms": 118.54,
+      "preview_ms": 6.69,
+      "service_ms": 17.57,
+      "ocr_ms": 414.23,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 566.99,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 412.91,
+          "inference_time_ms": 395.2,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x239"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 81.01,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:02.597621+00:00",
+      "frame_index": 166,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.88,
+      "segment_ms": 128.27,
+      "preview_ms": 6.76,
+      "service_ms": 18.61,
+      "ocr_ms": 501.19,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 664.77,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 413.57,
+          "inference_time_ms": 405.01,
+          "preprocess_variant": "blackhat",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 499.18,
+          "inference_time_ms": 84.57,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x196"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:03.468333+00:00",
+      "frame_index": 167,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.22,
+      "segment_ms": 106.67,
+      "preview_ms": 7.01,
+      "service_ms": 2.14,
+      "ocr_ms": 415.02,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 541.11,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 413.7,
+          "inference_time_ms": 387.69,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.57,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:04.458667+00:00",
+      "frame_index": 168,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.29,
+      "segment_ms": 121.59,
+      "preview_ms": 6.99,
+      "service_ms": 2.1,
+      "ocr_ms": 396.38,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 537.41,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 394.92,
+          "inference_time_ms": 379.56,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.57,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:05.274942+00:00",
+      "frame_index": 169,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.85,
+      "segment_ms": 119.83,
+      "preview_ms": 6.56,
+      "service_ms": 2.35,
+      "ocr_ms": 186.84,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 325.48,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 100.95,
+          "inference_time_ms": 93.85,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 184.87,
+          "inference_time_ms": 82.56,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x188"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:06.280593+00:00",
+      "frame_index": 170,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.28,
+      "segment_ms": 129.71,
+      "preview_ms": 7.42,
+      "service_ms": 13.03,
+      "ocr_ms": 189.96,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 350.45,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 188.28,
+          "inference_time_ms": 88.84,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 187.92,
+          "inference_time_ms": 78.18,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x199"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:07.612937+00:00",
+      "frame_index": 171,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.34,
+      "segment_ms": 121.81,
+      "preview_ms": 6.76,
+      "service_ms": 21.91,
+      "ocr_ms": 507.95,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 668.83,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 419.89,
+          "inference_time_ms": 413.66,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 505.92,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x189"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:08.474961+00:00",
+      "frame_index": 172,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.91,
+      "segment_ms": 115.29,
+      "preview_ms": 6.91,
+      "service_ms": 2.23,
+      "ocr_ms": 404.25,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 538.63,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 402.92,
+          "inference_time_ms": 396.57,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:09.205486+00:00",
+      "frame_index": 173,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.89,
+      "segment_ms": 130.29,
+      "preview_ms": 6.61,
+      "service_ms": 15.87,
+      "ocr_ms": 106.79,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 269.52,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 105.26,
+          "inference_time_ms": 88.09,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:10.584806+00:00",
+      "frame_index": 174,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.16,
+      "segment_ms": 127.71,
+      "preview_ms": 7.61,
+      "service_ms": 22.7,
+      "ocr_ms": 472.29,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 640.52,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 470.88,
+          "inference_time_ms": 381.87,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 87.27,
+          "inference_time_ms": 80.25,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x196"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:11.517935+00:00",
+      "frame_index": 175,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.88,
+      "segment_ms": 128.89,
+      "preview_ms": 7.47,
+      "service_ms": 20.34,
+      "ocr_ms": 425.52,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 592.15,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 424.2,
+          "inference_time_ms": 406.07,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:12.582731+00:00",
+      "frame_index": 176,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.65,
+      "segment_ms": 110.39,
+      "preview_ms": 7.17,
+      "service_ms": 2.27,
+      "ocr_ms": 514.66,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 644.2,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 513.29,
+          "inference_time_ms": 394.56,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 117.27,
+          "inference_time_ms": 93.73,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x200"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:13.502028+00:00",
+      "frame_index": 177,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.77,
+      "segment_ms": 120.15,
+      "preview_ms": 6.4,
+      "service_ms": 18.0,
+      "ocr_ms": 419.73,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 574.1,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 418.38,
+          "inference_time_ms": 399.19,
+          "preprocess_variant": "blackhat",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:14.507304+00:00",
+      "frame_index": 178,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.8,
+      "segment_ms": 128.88,
+      "preview_ms": 6.35,
+      "service_ms": 2.27,
+      "ocr_ms": 425.86,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 573.21,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 424.5,
+          "inference_time_ms": 418.7,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x239"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:15.603289+00:00",
+      "frame_index": 179,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.54,
+      "segment_ms": 118.31,
+      "preview_ms": 7.72,
+      "service_ms": 2.2,
+      "ocr_ms": 527.42,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 666.23,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 526.09,
+          "inference_time_ms": 405.71,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x239"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 525.61,
+          "inference_time_ms": 93.3,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x198"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:16.505148+00:00",
+      "frame_index": 180,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.55,
+      "segment_ms": 114.91,
+      "preview_ms": 6.54,
+      "service_ms": 2.35,
+      "ocr_ms": 431.41,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 565.81,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 430.05,
+          "inference_time_ms": 403.4,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x239"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:17.479032+00:00",
+      "frame_index": 181,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 10.38,
+      "segment_ms": 110.7,
+      "preview_ms": 7.32,
+      "service_ms": 2.37,
+      "ocr_ms": 414.59,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 545.43,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 413.25,
+          "inference_time_ms": 407.17,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:18.450833+00:00",
+      "frame_index": 182,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.99,
+      "segment_ms": 113.26,
+      "preview_ms": 7.08,
+      "service_ms": 2.15,
+      "ocr_ms": 385.71,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 518.26,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 384.35,
+          "inference_time_ms": 377.63,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:19.476498+00:00",
+      "frame_index": 183,
+      "request_ms": 0.0,
+      "frame_stable": true,
+      "decode_ms": 9.68,
+      "segment_ms": 112.32,
+      "preview_ms": 6.31,
+      "service_ms": 2.17,
+      "ocr_ms": 421.64,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 552.17,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 420.3,
+          "inference_time_ms": 392.94,
+          "preprocess_variant": "blackhat",
+          "ocr_input_size": "576x240"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:20.154556+00:00",
+      "frame_index": 184,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.66,
+      "segment_ms": 113.55,
+      "preview_ms": 6.44,
+      "service_ms": 2.27,
+      "ocr_ms": 98.34,
+      "cache_hits": 1,
+      "ocr_real_count": 1,
+      "total_ms": 230.3,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 96.9,
+          "inference_time_ms": 90.93,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x238"
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 84.48,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:21.644543+00:00",
+      "frame_index": 185,
+      "request_ms": 0.01,
+      "frame_stable": false,
+      "decode_ms": 10.35,
+      "segment_ms": 97.08,
+      "preview_ms": 7.71,
+      "service_ms": 20.5,
+      "ocr_ms": 579.88,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 715.59,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 439.78,
+          "inference_time_ms": 432.22,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x236"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 578.19,
+          "inference_time_ms": 136.89,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x191"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:22.613617+00:00",
+      "frame_index": 186,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.72,
+      "segment_ms": 136.1,
+      "preview_ms": 6.69,
+      "service_ms": 14.26,
+      "ocr_ms": 515.97,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 682.79,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 514.28,
+          "inference_time_ms": 411.26,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 101.22,
+          "inference_time_ms": 94.83,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x192"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:54.759629+00:00",
+      "frame_index": 187,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.81,
+      "segment_ms": 130.77,
+      "preview_ms": 6.53,
+      "service_ms": 2.22,
+      "ocr_ms": 681.75,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 831.13,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 680.34,
+          "inference_time_ms": 402.51,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x243"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 276.38,
+          "inference_time_ms": 258.67,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x211"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:55.540879+00:00",
+      "frame_index": 188,
+      "request_ms": 0.0,
+      "frame_stable": false,
+      "decode_ms": 9.69,
+      "segment_ms": 122.4,
+      "preview_ms": 6.63,
+      "service_ms": 2.21,
+      "ocr_ms": 455.0,
+      "cache_hits": 0,
+      "ocr_real_count": 2,
+      "total_ms": 595.99,
+      "chips": [
+        {
+          "index": 1,
+          "cached": false,
+          "ocr_wall_ms": 453.15,
+          "inference_time_ms": 351.95,
+          "preprocess_variant": "clahe_sharpen",
+          "ocr_input_size": "576x242"
+        },
+        {
+          "index": 2,
+          "cached": false,
+          "ocr_wall_ms": 101.59,
+          "inference_time_ms": 74.88,
+          "preprocess_variant": "laser_dark",
+          "ocr_input_size": "576x194"
+        }
+      ]
+    },
+    {
+      "ts": "2026-08-21T09:53:56.068177+00:00",
+      "frame_index": 189,
+      "request_ms": 0.01,
+      "frame_stable": false,
+      "decode_ms": 9.94,
+      "segment_ms": 136.37,
+      "preview_ms": 5.49,
+      "service_ms": 2.43,
+      "ocr_ms": 0.98,
+      "cache_hits": 2,
+      "ocr_real_count": 0,
+      "total_ms": 155.27,
+      "chips": [
+        {
+          "index": 1,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 351.95,
+          "preprocess_variant": null,
+          "ocr_input_size": null
+        },
+        {
+          "index": 2,
+          "cached": true,
+          "ocr_wall_ms": 0.0,
+          "inference_time_ms": 74.88,
+          "preprocess_variant": null,
+          "ocr_input_size": null
         }
       ]
     }

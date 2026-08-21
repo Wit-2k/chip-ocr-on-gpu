@@ -2,7 +2,7 @@
 
 > 使用浏览器摄像头实时识别芯片型号，纯 OpenCV 分割 + RapidOCR 推理，无需部署 PaddleOCR。
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0.135+-009688?logo=fastapi&logoColor=white)![FastAPI](https://img.shields.io/badge/RapidOCR-3.8+-f44336?logo=rapidocr&logoColor=white)![Gradio](https://img.shields.io/badge/Gradio-6.13+-FF6B00?logo=gradio&logoColor=white)![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-CUDA-7B68EE?logo=onnx&logoColor=white)![License](https://img.shields.io/badge/License-MIT-green)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.135+-009688?logo=fastapi&logoColor=white)![RapidOCR](https://img.shields.io/badge/RapidOCR-3.8+-f44336?logo=rapidocr&logoColor=white)![Gradio](https://img.shields.io/badge/Gradio-6.13+-FF6B00?logo=gradio&logoColor=white)![PyTorch](https://img.shields.io/badge/PyTorch-CUDA-EE4C2C?logo=pytorch&logoColor=white)![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
@@ -42,7 +42,7 @@
 │                                              ▼              │
 │                                     ┌──────────────┐        │
 │                                     │  RapidOCR    │        │
-│                                     │ (OpenVINO)   │        │
+│                                     │ (PyTorch)    │        │
 │                                     └──────┬───────┘        │
 │                                            ▼                │
 │  ┌──────────────┐   ┌───────────────────────────────────┐   │
@@ -64,10 +64,10 @@
 - Python ≥ 3.11（推荐 3.14）
 - 摄像头设备（推荐 2560×1440 @ 30fps）
 - Windows / macOS / Linux
-- **NVIDIA 独立显卡**（GPU 推理必需）
-  - 必须安装 **CUDA Toolkit**（与所用 PyTorch / RapidOCR 轮子匹配的版本）
-  - 必须安装 **cuDNN**，并将 cuDNN 运行库目录（包含 `cudnn64_*.dll` 等）添加到系统 `PATH` 环境变量中
-  - 缺少上述任一组件将无法加载 GPU 推理后端
+- **NVIDIA 独立显卡**（当前 GPU 推理后端为 PyTorch CUDA）
+  - 必须安装与 PyTorch 版本匹配的 CUDA 运行环境；建议安装 PyTorch 官方 CUDA wheel
+  - 确认 `torch.cuda.is_available()` 返回 `True`，且显卡驱动支持对应 CUDA 版本
+  - 当前默认使用 `device_id = 0`；未正确安装 CUDA 环境时，OCR 服务无法加载 GPU 推理后端
 
 ### 安装依赖
 
@@ -78,6 +78,12 @@ uv sync
 # 或使用 pip
 pip install -e .
 ```
+
+> ⚠️ **PyTorch 安装说明**：项目当前使用 PyTorch CUDA 作为 RapidOCR 推理后端。请根据本机显卡驱动和 CUDA 版本，按照 [PyTorch 官方安装向导](https://pytorch.org/get-started/locally/) 操作
+
+> 参考命令：`uv pip install torch torchvision --no-cached --torch-backend=cu130`
+
+> 安装完成后确认 `torch.cuda.is_available()` 返回 `True`
 
 ### 启动系统
 
@@ -101,7 +107,7 @@ uv run display.py
 ## 📁 项目结构
 
 ```
-pure-onnx/
+chip-ocr-on-gpu/
 ├── display.py              # 🖥️  Gradio 网页入口（:7860）
 ├── ocr_server.py           # ⚡ FastAPI OCR 后端（:8000）
 ├── ocr_client.py           # 📡 OCR 请求客户端 + 进程管理
@@ -151,13 +157,10 @@ python segment.py images/fourth.jpg chip_crop.jpg --no-debug
 
 | 配置项 | 值 |
 |---|---|
-| 推理引擎 | ONNX Runtime + CUDA |
-| 模型版本 | PPOCRv6 Small |
+| 推理引擎 | PyTorch + CUDA |
+| 模型版本 | 检测/识别使用 PPOCRv6 Small，方向分类使用 PP-OCRv4 模型 |
 | 检测输入限制 | `LIMIT_SIDE_LEN = 384` |
-| CUDA 设备 | `device_id = 0`，`use_cuda = True` |
-| cuDNN 卷积算法搜索 | `EXHAUSTIVE` |
-| 显存分配策略 | `arena_extend_strategy = kNextPowerOfTwo` |
-| 默认流拷贝 | `do_copy_in_default_stream = True` |
+| CUDA 设备 | `EngineConfig.torch.use_cuda = True`，`device_id = 0` |
 
 ### 3. 型号规则库 (`chip_rules.csv`)
 
@@ -259,6 +262,6 @@ powershell -File PID-Check.ps1
 ## 🤝 致谢
 
 - [RapidOCR](https://github.com/RapidAI/RapidOCR) — OCR 引擎封装
-- [ONNX Runtime](https://github.com/microsoft/onnxruntime) — Nvidia 显卡推理后端 
+- [PyTorch](https://pytorch.org/) — Nvidia 显卡推理后端
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) — OCR 模型
 - [Gradio](https://github.com/gradio-app/gradio) — Web UI 框架

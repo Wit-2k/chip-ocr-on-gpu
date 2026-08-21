@@ -7,7 +7,6 @@ requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.135.3",
     "gradio>=6.13.0",
-    "onnxruntime-gpu>=1.21.0",
     "opencv-python>=4.13.0.92",
     "python-multipart>=0.0.24",
     "rapidocr>=3.8.0",
@@ -16,6 +15,4 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = [
-    "pyinstaller>=6.20.0",
-]
+dev = ["pyinstaller>=6.20.0"]
